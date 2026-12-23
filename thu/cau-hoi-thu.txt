@@ -1,0 +1,124 @@
+# Bộ 100 câu hỏi thử của cổng chỉ đường. Viết 23/12/2026, TRƯỚC khi viết ô tìm kiếm.
+# Mỗi dòng: câu hỏi | bài đúng (1–3 đường dẫn, dạng <mã trang>/<đường dẫn>) . Dấu "-" = các trang chưa có bài.
+# Mã trang: hs hocsauhocrong · ta tienganhcanban · th tamhonkhoe · dn daynentang · kd kinhdoanhnho · bv baovethiennhien · kn kynanglamviec · av anuongvandong · tn trachnhiemxahoi
+
+## anuongvandong
+mất ngủ hoài phải làm sao | av/ngu-nghi/mat-ngu-man-tinh/ av/ngu-nghi/ve-sinh-giac-ngu/ dn/khoa-hoc/cham-tam-tri-co-ban/tuan-5/giac-ngu/
+mot ngay nen uong bao nhieu nuoc | av/an-uong/nuoc/
+uống cà phê nhiều có hại không | av/an-uong/caffeine/
+người lớn ngủ mấy tiếng là đủ | av/ngu-nghi/gio-ngu/
+nhịn ăn 16 8 có giảm cân không | av/phuong-phap/nhin-an-gian-doan/ av/hieu-dung/ngo-nhan-nhin-an/ th/khoa-hoc/than-the-3/
+bé 6 tháng bắt đầu ăn dặm thế nào | av/tuoi/an-dam/
+uống nước ép detox thải độc có đúng ko | av/hieu-dung/ngo-nhan-detox/
+ngồi văn phòng cả ngày đau lưng | av/van-dong/ngoi-lau/ dn/khoa-hoc/van-dong-an-toan/tuan-2/ngoi-it-lai/ dn/khoa-hoc/15-phut-moi-ngay/tuan-1/nghi-ngan-gian-co/
+ăn mặn quá thì bớt kiểu gì | av/an-uong/muoi/ av/hieu-dung/ngo-nhan-muoi/
+bà bầu nên ăn gì | av/tuoi/mang-thai-cho-bu/
+
+## daynentang
+con nghiện điện thoại | dn/khoa-hoc/gia-dinh-va-cong-dong/tuan-3/ke-hoach-man-hinh-gia-dinh/ dn/khoa-hoc/gia-dinh-10-14/tuan-5/dien-thoai-va-mang-xa-hoi/ dn/khoa-hoc/tu-hoc-tu-quan/tuan-5/tap-trung-va-dien-thoai/
+con hay nói dối thì làm sao | dn/khoa-hoc/gia-dinh-2-8/tuan-1/g1-noi-that-long-nhe/ hs/doc-p4c/doc-04/
+vợ chồng hay cãi nhau trước mặt con | dn/khoa-hoc/vo-chong-dong-long/tuan-5/truoc-mat-con/ dn/khoa-hoc/vo-chong-dong-long/tuan-4/khi-nong-gian/ dn/khoa-hoc/vo-chong-dong-long/tuan-3/noi-khi-bat-dong/
+em bé khóc hoài không nín | dn/khoa-hoc/gia-dinh-0-2/tuan-8/khi-con-khoc-khi-bo-me-met/
+con tuổi dậy thì không chịu nói chuyện với ba mẹ | dn/khoa-hoc/gia-dinh-10-14/tuan-2/lang-nghe-de-con-ke/ dn/khoa-hoc/gia-dinh-10-14/tuan-1/hieu-tuoi-10-14/ dn/khoa-hoc/gia-dinh-10-14/
+day con lam viec nha | dn/khoa-hoc/viec-nha-chia-deu/tuan-3/3a-day-con-lam-viec-nha/ dn/khoa-hoc/gia-dinh-2-8/tuan-5/g5-viec-nha-cua-con/ dn/khoa-hoc/viec-nha-chia-deu/tuan-2/2b-bang-viec-cua-con/
+tháng nào cũng hết tiền không biết tiêu vào đâu | dn/khoa-hoc/tien-nha-minh/tuan-1/1a-tien-di-dau/ dn/khoa-hoc/tien-nha-minh/tuan-2/2a-bang-thu-chi-thang/ dn/khoa-hoc/15-phut-moi-ngay/tuan-3/luong-di-dau/
+ông bà lớn tuổi tập gì cho khỏi té | dn/khoa-hoc/van-dong-an-toan/tuan-9/phong-te-nga/ dn/khoa-hoc/van-dong-an-toan/tuan-5/thang-bang/ av/van-dong/suc-manh-thang-bang/
+ôn thi sao cho nhớ lâu | dn/khoa-hoc/tu-hoc-tu-quan/tuan-4/on-tap-nho-lau/ dn/khoa-hoc/tu-hoc-tu-quan/tuan-7/thi-cu/ hs/cach-hoc-cach-nghi/ch-02/
+con hay giận dữ ăn vạ | dn/khoa-hoc/gia-dinh-2-8/tuan-4/g4-dung-tho-noi/ dn/khoa-hoc/gia-dinh-2-8/tuan-10/t10-goc-binh-tinh/ dn/khoa-hoc/gia-dinh-2-8/tuan-7/g7-tham-tu-cam-xuc/
+dạy con biết tiết kiệm tiền | dn/khoa-hoc/tien-nha-minh/tuan-3/3b-hu-ba-ngan/ dn/cong-cu/hu-ba-ngan/ dn/khoa-hoc/tien-nha-minh/tuan-2/2b-can-hay-muon/
+
+## hocsauhocrong
+dạy con phân số | hs/toan/toan-09/ hs/toan/toan-11/ hs/toan/toan-58/
+vì sao có cầu vồng | hs/doc-p4c/doc-83/ hs/khoa-hoc/kh-158/ hs/doc-p4c/doc-114/
+nợ thẻ tín dụng trả tối thiểu | hs/cach-hoc-cach-nghi/hs-71/
+con bị bắt nạt ở trường | hs/cong-dan/cd-08/ dn/khoa-hoc/lon-len-an-toan/tuan-5/ban-be-va-bat-nat/ hs/cong-dan/cd-17/
+bị bỏng nước sôi sơ cứu sao | hs/cach-hoc-cach-nghi/hs-40/
+lãi kép là gì | hs/cach-hoc-cach-nghi/hs-33/
+vi sao co ngay va dem | hs/khoa-hoc/kh-47/
+thí nghiệm nam châm cho bé | hs/khoa-hoc/kh-38/ hs/khoa-hoc/kh-115/
+cách nhận biết tin giả trên mạng | hs/cach-hoc-cach-nghi/ln-03/ hs/cach-hoc-cach-nghi/hs-32/
+tính diện tích hình thang | hs/toan/toan-76/
+đặt mật khẩu sao cho an toàn | hs/cach-hoc-cach-nghi/hs-28/ hs/cach-hoc-cach-nghi/hs-05/ kn/bai-hoc/k10-mat-khau-va-thong-tin-ca-nhan/
+
+## tienganhcanban
+học tiếng Anh cho người mất gốc | ta/ielts/pronunciation/ ta/ielts/4-5/ ta/ielts/pronunciation/01-english-vs-vietnamese/
+phát âm đuôi ed | ta/ielts/pronunciation/08-ed-endings/
+tu hoc ielts tu dau | ta/ielts/4-5/ ta/ielts/ ta/ielts/pronunciation/
+tiếng anh cho bé lớp 1 | ta/kids/starters/ ta/kids/
+truyện tiếng Anh cho trẻ em | ta/kids/stories/
+nói tiếng anh giới thiệu món ăn Việt Nam | ta/viet-nam/an-uong/01/ ta/viet-nam/an-uong/03/ ta/viet-nam/
+cách đọc phiên âm ipa | ta/ielts/pronunciation/03-reading-ipa/
+phân biệt sheep với ship | ta/ielts/pronunciation/18-ee-ih/
+trọng âm tiếng Anh | ta/ielts/pronunciation/25-word-stress-2-syllables/ ta/ielts/pronunciation/26-word-stress-longer/ ta/ielts/pronunciation/28-sentence-stress-rhythm/
+ielts 6.5 lên 7.5 học gì | ta/ielts/65-75/
+
+## tamhonkhoe
+làm sao để tha thứ cho người khác | th/giao-thoa/tuan-08/
+tập thiền cho người mới bắt đầu | av/thien/thien-10-phut/ th/khe/phat-giao/pg1-tuan-01/ th/khoa-hoc/phat-giao-1/
+chủ nghĩa khắc kỷ là gì | th/khoa-hoc/khac-ky-1/ th/khe/khac-ky/ th/khe/khac-ky/kk1-tuan-01/
+tìm hiểu đạo phật | th/khe/phat-giao/ th/khoa-hoc/phat-giao-1/ th/khe/phat-giao/pg1-tuan-01/
+hồi giáo có những điều gì cơ bản | th/khoa-hoc/hoi-giao-1/ th/khe/hoi-giao/ th/khe/hoi-giao/hg1-tuan-02/
+sợ chết sợ già | th/khoa-hoc/khac-ky-3/ th/khe/khac-ky/kk3-tuan-01/ th/khe/khac-ky/kk3-tuan-02/
+trò chơi giúp trẻ bình tĩnh lại | th/goc-tre/gtr-01/ th/goc-tre/gtr-05/ dn/khoa-hoc/gia-dinh-2-8/tuan-10/t10-goc-binh-tinh/
+song biet on moi ngay | th/giao-thoa/tuan-02/ dn/khoa-hoc/gia-dinh-2-8/tuan-2/g2-ba-dieu-cam-on/
+đạo đức kinh của lão tử | th/khoa-hoc/dao-giao-1/ th/khe/dao-giao/ th/khoa-hoc/dao-giao-2/
+kinh thánh dạy gì về lo lắng | th/khe/kito-giao/kt1-tuan-05/
+
+## kinhdoanhnho
+mở quán cà phê cần bao nhiêu vốn | kd/bai/nganh-ca-phe/
+bán hàng online có phải đóng thuế không | kd/bai/ban-qua-mang-xa-hoi-tu-khai-thue/ kd/bai/ban-tren-san-tmdt-thue/ kd/bai/thue-ho-kinh-doanh-2026/
+dang ky ho kinh doanh o dau | kd/bai/dang-ky-ho-kinh-doanh/
+mở tiệm nail cần gì | kd/bai/nganh-spa-toc-nail/ kd/bai/hoa-chat-an-toan-tiem-toc-nail/ kd/bai/nganh-nghe-co-dieu-kien/
+cho thuê phòng trọ đóng thuế sao | kd/bai/thue-cho-thue-nha-phong-tro/
+khách bom hàng hoài | kd/bai/doi-tra-hoan-hang-bom-hang/
+quán ăn nhỏ có cần giấy an toàn thực phẩm ko | kd/bai/an-toan-thuc-pham-quan-an/
+buôn bán ế quá có nên đóng cửa | kd/bai/dau-hieu-lo-that/ kd/bai/dong-cua-dung-cach/
+tính giá bán sao cho có lời | kd/bai/gia-von-gia-ban-tien-loi/ kd/bai/dinh-gia-ban/
+nên mở công ty hay hộ kinh doanh | kd/bai/ho-kinh-doanh-hay-cong-ty/ kd/bai/ho-kinh-doanh-va-cong-ty/
+
+## baovethiennhien
+phân loại rác tại nhà | bv/nha-minh/nl-07/ bv/nha-minh-nhe-tay/nh-02/ bv/nha-minh-nhe-tay/nh-08/
+tiền điện tháng này cao quá | bv/nha-minh/nl-13/ bv/nha-minh-nhe-tay/nh-05/
+bui min co nen deo khau trang | bv/nha-minh/nl-10/
+nhà nóng quá mà không có máy lạnh | bv/nha-minh/nl-18/ bv/nha-minh/nl-17/
+nhặt được chim non rớt khỏi tổ | bv/nhan-ai-dong-vat/dv-06/
+động vật quý hiếm ở Việt Nam | bv/loai-viet-nam/ bv/loai-viet-nam/lo-01/ bv/loai-viet-nam/lo-02/
+hàng xóm hát karaoke ồn không ngủ được | bv/nha-minh/nl-09/
+bớt xài bao ni lông khi đi chợ | bv/nha-minh/nl-05/ bv/nha-minh-nhe-tay/nh-04/
+hoạt động ngoài trời cho con khám phá thiên nhiên | bv/so-thien-nhien/ bv/so-thien-nhien/tn-01/ bv/hoc-cung-con/
+hộp nhựa đựng đồ ăn nóng có sao không | bv/nha-minh/nl-06/
+
+## kynanglamviec
+viết cv khi chưa có kinh nghiệm | kn/bai-hoc/k2-viet-cv-dau-tien/
+di phong van can chuan bi gi | kn/bai-hoc/k2-chuan-bi-phong-van/ kn/bai-hoc/k2-ke-vi-du-star/
+sếp giao nhiều việc quá làm không kịp | kn/bai-hoc/k5-sap-uu-tien-nhieu-viec/ kn/bai-hoc/k5-ghi-viec-va-bao-som/
+mới lên làm trưởng nhóm bỡ ngỡ | kn/bai-hoc/k7-tu-chuyen-vien-thanh-quan-ly/ kn/lo-trinh/n5/
+đồng nghiệp mâu thuẫn trong nhóm | kn/bai-hoc/k8-doi-thoai-kho/ kn/bai-hoc/k8-go-bat-dong-chuyen-mon/ kn/bai-hoc/k8-phoi-hop-dong-nghiep/
+cách viết email cho sếp | kn/bai-hoc/k2-viet-email-cong-viec/
+dùng chatgpt trong công việc có an toàn không | kn/bai-hoc/k10-dung-ai-an-toan/
+khách hàng phàn nàn thì xử lý sao | kn/bai-hoc/k3-xu-ly-yeu-cau-khach-hang/ kd/bai/khieu-nai-doi-tra/
+không biết mình hợp nghề gì | kn/bai-hoc/k7-hieu-minh-chon-huong/ kn/lo-trinh/n2/
+nhận tin nhắn lạ nghi lừa đảo | kn/bai-hoc/k10-nhan-ra-lua-dao-qua-email-tin-nhan/ hs/cach-hoc-cach-nghi/hs-29/ dn/khoa-hoc/lon-len-an-toan/tuan-4/nhan-ra-lua-dao/
+
+## trachnhiemxahoi
+bị sa thải không báo trước | tn/bai/tro-cap-thoi-viec-mat-viec/ tn/bai/hop-dong-lao-dong/ tn/bai/giu-bang-chung/
+công ty nợ lương 2 tháng | tn/bai/giu-bang-chung/ tn/bai/hop-dong-lao-dong/ tn/bai/tien-luong-lam-them-gio/
+tang ca duoc tra bao nhieu tien | tn/bai/tien-luong-lam-them-gio/
+nghỉ thai sản được mấy tháng | tn/bai/lao-dong-nu/
+đi xuất khẩu lao động Nhật tốn bao nhiêu | tn/bai/di-lam-viec-o-nuoc-ngoai/ tn/bai/truoc-khi-di-nuoc-ngoai/
+lỡ vay app bị đòi nợ khủng bố | tn/bai/vay-qua-ung-dung-tin-dung-den/
+bị té gãy tay lúc đang làm công ty có đền không | tn/bai/tai-nan-lao-dong/
+sếp nam hay đụng chạm em | tn/bai/phan-biet-doi-xu-quay-roi/ dn/khoa-hoc/tu-tin-an-toan/tuan-4/khi-bi-quay-roi/
+làm tự do có đóng bảo hiểm xã hội được không | tn/bai/bhxh-tu-nguyen/ tn/bai/lao-dong-tu-do/
+
+## chưa có bài
+cách làm hộ chiếu online | -
+sửa máy giặt không vắt | -
+lịch thi đấu bóng đá tối nay | -
+cách nuôi cá koi | -
+học lái xe ô tô bằng B2 | -
+kết quả xổ số miền nam | -
+cách đan len khăn quàng cổ | -
+mua vé máy bay giá rẻ | -
+chơi đàn guitar cho người mới | -
+cài lại windows cho laptop | -
