@@ -1,0 +1,207 @@
+# Câu hỏi thường gặp, ghim tay vào bài có thật. Mỗi dòng: cách hỏi 1 ; cách hỏi 2 … | mã/đường-dẫn …
+# Bài xếp theo thứ tự nên đọc trước. _build/muc_luc.py dừng lại nếu một đường dẫn không có trong mục lục.
+
+## Con nhỏ, nuôi dạy con
+con xem điện thoại nhiều quá ; con mê điện thoại máy tính bảng ; giới hạn giờ xem màn hình cho con ; con chơi game suốt ngày ; con xem tivi youtube cả ngày ; cai điện thoại cho con | dn/khoa-hoc/gia-dinh-va-cong-dong/tuan-3/ke-hoach-man-hinh-gia-dinh/ dn/khoa-hoc/gia-dinh-10-14/tuan-5/dien-thoai-va-mang-xa-hoi/ dn/cong-cu/thoa-thuan-gia-dinh/
+trẻ nói dối ; con không nói thật ; dạy con trung thực | dn/khoa-hoc/gia-dinh-2-8/tuan-1/g1-noi-that-long-nhe/ hs/doc-p4c/doc-04/ dn/khoa-hoc/gia-dinh-2-8/tuan-6/g6-nhan-loi-va-sua-loi/
+con hay cáu ăn vạ ; con la hét khi không được ý ; con giận dữ ném đồ ; bé mè nheo khóc lóc ; dạy con kiềm chế cơn giận | dn/khoa-hoc/gia-dinh-2-8/tuan-4/g4-dung-tho-noi/ dn/khoa-hoc/gia-dinh-2-8/tuan-10/t10-goc-binh-tinh/ dn/khoa-hoc/gia-dinh-2-8/tuan-7/g7-tham-tu-cam-xuc/
+trẻ sơ sinh quấy khóc đêm ; em bé khóc mãi ; con khóc bố mẹ kiệt sức ; dỗ em bé | dn/khoa-hoc/gia-dinh-0-2/tuan-8/khi-con-khoc-khi-bo-me-met/ dn/khoa-hoc/gia-dinh-0-2/
+chơi gì với em bé dưới 2 tuổi ; bé 1 tuổi chơi gì ; dạy bé tập nói ; bé chậm nói ; nói chuyện với em bé | dn/khoa-hoc/gia-dinh-0-2/tuan-3/goi-ten/ dn/khoa-hoc/gia-dinh-0-2/ dn/khoa-hoc/gia-dinh-0-2/tuan-7/van-dong-do-choi-tu-lam/
+đọc sách cho bé ; đọc truyện cho con nghe ; tập cho con thích đọc sách | dn/khoa-hoc/gia-dinh-0-2/tuan-6/doc-sach-hat-ke/ hs/doc-p4c/doc-01/ hs/doc-p4c/
+con dậy thì khó nói chuyện ; con tuổi teen ít nói ; con cấp 2 cãi lại ba mẹ ; hiểu con tuổi mới lớn | dn/khoa-hoc/gia-dinh-10-14/tuan-2/lang-nghe-de-con-ke/ dn/khoa-hoc/gia-dinh-10-14/tuan-1/hieu-tuoi-10-14/ dn/khoa-hoc/gia-dinh-10-14/
+nói với con về dậy thì ; con bắt đầu dậy thì ; con gái có kinh nguyệt lần đầu ; thay đổi cơ thể tuổi dậy thì | dn/khoa-hoc/lon-len-an-toan/tuan-1/co-the-minh-dang-lon/ av/tam-sinh-ly/dau-thi/ dn/khoa-hoc/lon-len-an-toan/
+dạy con phòng xâm hại ; dạy con bảo vệ cơ thể ; vùng kín không ai được chạm ; bí mật nào con phải kể | dn/khoa-hoc/lon-len-an-toan/tuan-2/ranh-gioi-co-the/ hs/cong-dan/cd-15/ dn/khoa-hoc/lon-len-an-toan/
+con bị bạn đánh ; con bị bạn trêu chọc ; bạo lực học đường ; con bị cô lập ở lớp | hs/cong-dan/cd-08/ dn/khoa-hoc/lon-len-an-toan/tuan-5/ban-be-va-bat-nat/ hs/cong-dan/cd-17/
+con bị bắt nạt trên mạng ; bị nói xấu trên facebook | hs/cong-dan/cd-17/ dn/khoa-hoc/lon-len-an-toan/tuan-3/an-toan-tren-mang/
+con hút thuốc lá điện tử ; con uống rượu với bạn ; con bị bạn xấu rủ rê ; dạy con từ chối bạn | dn/khoa-hoc/gia-dinh-10-14/tuan-6/ban-be-ruou-bia-thuoc-la/ dn/khoa-hoc/lon-len-an-toan/tuan-6/noi-khong-van-giu-ban/
+tập cho con tự lập ; con lười không chịu tự làm ; con ỷ lại bố mẹ ; rèn tính tự giác cho con | dn/khoa-hoc/gia-dinh-2-8/tuan-1/t1-minh-tu-lam-duoc/ dn/cong-cu/bang-thoi-quen/ dn/khoa-hoc/gia-dinh-2-8/
+giao việc nhà cho trẻ ; con mấy tuổi làm được việc gì ; con không chịu phụ việc nhà | dn/khoa-hoc/viec-nha-chia-deu/tuan-3/3a-day-con-lam-viec-nha/ dn/khoa-hoc/gia-dinh-2-8/tuan-5/g5-viec-nha-cua-con/ dn/khoa-hoc/viec-nha-chia-deu/tuan-2/2b-bang-viec-cua-con/
+dạy con về tiền ; cho con tiền tiêu vặt ; con đòi mua đồ chơi ; dạy trẻ để dành tiền | dn/khoa-hoc/tien-nha-minh/tuan-3/3b-hu-ba-ngan/ dn/khoa-hoc/tien-nha-minh/tuan-2/2b-can-hay-muon/ dn/cong-cu/hu-ba-ngan/
+dạy con lòng biết ơn ; con không biết cảm ơn ; tập biết ơn mỗi tối | dn/khoa-hoc/gia-dinh-2-8/tuan-2/g2-ba-dieu-cam-on/ th/giao-thoa/tuan-02/ hs/doc-p4c/doc-38/
+anh em hay đánh nhau giành đồ chơi ; hai đứa con cãi nhau ; dạy con chia sẻ nhường nhịn | dn/khoa-hoc/gia-dinh-2-8/tuan-13/g13-thay-phien/ hs/cong-dan/cd-13/ hs/cong-dan/cd-09/
+con sợ hãi nhút nhát ; con thiếu tự tin | dn/khoa-hoc/gia-dinh-2-8/tuan-18/g18-can-dam-nho/ dn/khoa-hoc/tu-tin-an-toan/tuan-1/tu-tin-luyen-duoc/
+con khó ngủ thức khuya ; tập con ngủ đúng giờ | dn/khoa-hoc/gia-dinh-2-8/tuan-24/t24-giu-gio-ngu-mua-he/ av/ngu-nghi/gio-ngu/ dn/khoa-hoc/gia-dinh-2-8/
+nghỉ hè cho con làm gì ; lịch hè cho con | dn/khoa-hoc/gia-dinh-2-8/tuan-23/t23-lich-he-cua-con/ bv/so-thien-nhien/
+đặt nội quy trong nhà ; quy định cho con trong gia đình ; họp gia đình thế nào | dn/khoa-hoc/gia-tri-nha-minh/tuan-3/3a-soan-noi-quy/ dn/khoa-hoc/gia-tri-nha-minh/tuan-4/4b-hop-gia-dinh-dau-tien/ dn/cong-cu/bien-ban-hop-gia-dinh/
+đi làm xa nhớ con ; gọi điện cho con khi ở xa ; bố mẹ đi làm xa nhà | dn/khoa-hoc/15-phut-moi-ngay/tuan-4/gan-con-khi-o-xa/
+đăng ảnh con lên facebook có sao không ; bảo vệ hình ảnh của con trên mạng | hs/cach-hoc-cach-nghi/hs-67/ hs/cong-dan/cd-18/
+con bị lạc thì làm sao ; dạy con khi đi lạc | hs/cong-dan/cd-16/
+quyền trẻ em ; trẻ em có quyền gì | hs/cong-dan/cd-07/
+trẻ mấy tuổi được đi xe máy ; con 16 tuổi chạy xe gì được | hs/cong-dan/cd-21/
+
+## Vợ chồng, nhà cửa
+vợ chồng cãi nhau ; vợ chồng bất đồng dạy con ; chồng hay nóng tính ; giận nhau với vợ không nói chuyện | dn/khoa-hoc/vo-chong-dong-long/tuan-4/khi-nong-gian/ dn/khoa-hoc/vo-chong-dong-long/tuan-3/noi-khi-bat-dong/ dn/khoa-hoc/vo-chong-dong-long/tuan-5/truoc-mat-con/
+cãi nhau trước mặt con cái ; bố mẹ cãi nhau ảnh hưởng con | dn/khoa-hoc/vo-chong-dong-long/tuan-5/truoc-mat-con/ dn/khoa-hoc/vo-chong-dong-long/tuan-4/khi-nong-gian/ dn/khoa-hoc/vo-chong-dong-long/tuan-3/noi-khi-bat-dong/
+chồng không phụ việc nhà ; chia việc nhà cho công bằng ; vợ làm hết việc nhà | dn/khoa-hoc/viec-nha-chia-deu/tuan-2/2a-chia-lai-cong-bang/ dn/khoa-hoc/viec-nha-chia-deu/tuan-1/1a-nhin-thay-moi-viec/ dn/khoa-hoc/viec-nha-chia-deu/
+phòng cháy chữa cháy trong nhà ; nhà cháy thì thoát ra sao ; sạc xe điện trong nhà có cháy không | dn/khoa-hoc/nha-gon-nha-an-toan/tuan-2/phong-chay-va-thoat-nan/ hs/cach-hoc-cach-nghi/hs-51/ hs/cach-hoc-cach-nghi/hs-48/
+nhà có con nhỏ cần che chắn gì ; an toàn trong nhà cho bé ; ổ điện cầu thang nguy hiểm với trẻ | dn/khoa-hoc/nha-gon-nha-an-toan/tuan-1/ra-soat-an-toan/ dn/cong-cu/phieu-ra-soat-nha/ hs/cach-hoc-cach-nghi/hs-14/
+dọn nhà gọn gàng ; nhà bừa bộn quá | dn/khoa-hoc/nha-gon-nha-an-toan/tuan-3/nha-gon-bua-an-toan/ dn/khoa-hoc/viec-nha-chia-deu/tuan-3/3b-muoi-phut-don-nha/ dn/khoa-hoc/nha-gon-nha-an-toan/
+chuẩn bị bão lũ ; mất điện nhiều ngày cần gì ; túi đồ khẩn cấp cho gia đình | hs/cach-hoc-cach-nghi/hs-52/ hs/khoa-hoc/kh-61/ dn/khoa-hoc/nen-tang-khong-can-dien/
+
+## Tiền trong nhà
+lương không đủ sống ; tiền lương xài hết sạch ; không để dành được đồng nào ; cuối tháng là hết tiền ; tiền tiêu đi đâu không biết ; quản lý chi tiêu gia đình ; ghi chép chi tiêu | dn/khoa-hoc/tien-nha-minh/tuan-1/1a-tien-di-dau/ dn/khoa-hoc/tien-nha-minh/tuan-2/2a-bang-thu-chi-thang/ dn/khoa-hoc/15-phut-moi-ngay/tuan-3/luong-di-dau/
+để dành bao nhiêu tiền phòng khi có chuyện ; quỹ dự phòng khẩn cấp | dn/khoa-hoc/tien-nha-minh/tuan-3/3a-quy-khan-cap/ hs/cach-hoc-cach-nghi/hs-35/
+vay tiền ở đâu an toàn ; vay nóng tín dụng đen ; vay tiền qua app ; bị gọi điện đòi nợ đe dọa ; lỡ vay nặng lãi | tn/bai/vay-qua-ung-dung-tin-dung-den/ dn/khoa-hoc/tien-nha-minh/tuan-4/4a-vay-an-toan/ hs/cach-hoc-cach-nghi/hs-34/
+lãi suất kép tính sao ; gửi tiết kiệm bao lâu gấp đôi | hs/cach-hoc-cach-nghi/hs-33/ hs/cach-hoc-cach-nghi/hs-06/
+xài thẻ tín dụng sao cho đúng ; thẻ tín dụng chỉ trả tối thiểu | hs/cach-hoc-cach-nghi/hs-71/
+đầu tư sinh lời cao có phải lừa đảo ; bị rủ đầu tư tiền ảo đa cấp | hs/cach-hoc-cach-nghi/hs-37/ dn/khoa-hoc/15-phut-moi-ngay/tuan-3/tranh-bay-tien/
+có nên mua bảo hiểm nhân thọ ; mua bảo hiểm để làm gì | hs/cach-hoc-cach-nghi/hs-70/
+đi chợ tiết kiệm ; giảm tiền chợ | dn/khoa-hoc/tien-nha-minh/tuan-5/5a-di-cho-co-ke-hoach/ hs/cach-hoc-cach-nghi/hs-53/
+vật giá tăng lạm phát là gì | hs/cach-hoc-cach-nghi/hs-68/
+
+## Tâm trí, cảm xúc, sống tốt
+stress căng thẳng quá ; áp lực công việc mệt mỏi ; đầu óc lúc nào cũng căng ; giảm căng thẳng | av/tam-sinh-ly/cang-thang/ dn/khoa-hoc/cham-tam-tri-co-ban/tuan-2/goi-ten-tho-cham/ dn/khoa-hoc/cham-tam-tri-co-ban/
+lo âu suy nghĩ nhiều ; hay lo lắng vô cớ ; nghĩ linh tinh không dứt | dn/khoa-hoc/cham-tam-tri-co-ban/tuan-6/lo-lang-vong-vo/ dn/khoa-hoc/cham-tam-tri-co-ban/tuan-3/neo-lai/ dn/khoa-hoc/cham-tam-tri-co-ban/
+buồn chán không muốn làm gì ; thấy trống rỗng ; trầm cảm là gì ; có phải mình bị trầm cảm | dn/khoa-hoc/cham-tam-tri-co-ban/ hs/cach-hoc-cach-nghi/tl-13/ tn/nhom/suc-khoe-tam-than/
+cô đơn không có ai để nói chuyện ; không có bạn bè | dn/khoa-hoc/cham-tam-tri-co-ban/tuan-8/ket-noi/ dn/khoa-hoc/15-phut-moi-ngay/tuan-4/nguoi-co-the-nho/
+kiệt sức quá tải muốn nghỉ hết ; burnout | dn/khoa-hoc/15-phut-moi-ngay/tuan-4/khi-qua-tai/ dn/khoa-hoc/tu-hoc-tu-quan/tuan-10/khi-qua-tai/ av/tam-sinh-ly/cang-thang/
+kiềm chế nóng giận ; hay nổi nóng ; bớt giận | dn/khoa-hoc/cham-tam-tri-co-ban/tuan-3/neo-lai/ th/khoa-hoc/khac-ky-4/ dn/khoa-hoc/vo-chong-dong-long/tuan-4/khi-nong-gian/
+tha thứ cho người làm mình đau ; buông bỏ oán giận ; hết hận một người | th/giao-thoa/tuan-08/
+tập ngồi thiền ; thiền hơi thở ; mới tập thiền nên bắt đầu sao ; chánh niệm là gì | av/thien/thien-10-phut/ th/khoa-hoc/phat-giao-1/ av/tho/tho-cham/
+bài tập thở ; hít thở cho bớt hồi hộp | av/tho/tho-cham/ dn/khoa-hoc/cham-tam-tri-co-ban/tuan-2/goi-ten-tho-cham/
+sợ già sợ chết ; nghĩ về cái chết theo triết học ; người thân mất | th/khoa-hoc/khac-ky-3/ th/khoa-hoc/dao-giao-3/ th/khoa-hoc/phat-giao-3/
+sống biết ơn hằng ngày ; tập lòng biết ơn | th/giao-thoa/tuan-02/ dn/khoa-hoc/gia-dinh-2-8/tuan-2/g2-ba-dieu-cam-on/
+phật giáo dạy gì ; tứ diệu đế ; giáo lý nhà phật cơ bản | th/khe/phat-giao/ th/khoa-hoc/phat-giao-1/ th/khoa-hoc/phat-giao-2/
+thiên chúa giáo công giáo tin lành ; đọc kinh thánh ; lời chúa | th/khe/kito-giao/ th/khoa-hoc/kito-giao-1/ th/khoa-hoc/kito-giao-2/
+đạo hồi là gì ; người hồi giáo tin gì ; tháng ramadan | th/khe/hoi-giao/ th/khoa-hoc/hoi-giao-1/ th/khoa-hoc/hoi-giao-4/
+lão tử trang tử ; vô vi là gì ; đạo gia | th/khe/dao-giao/ th/khoa-hoc/dao-giao-1/ th/khoa-hoc/dao-giao-2/
+do thái giáo là gì ; ngày sabbath ; đạo do thái | th/khe/do-thai-giao/ th/khoa-hoc/do-thai-giao-1/ th/khoa-hoc/do-thai-giao-4/
+ấn độ giáo hindu ; chí tôn ca gita ; ta là ai ; bất nhị | th/khe/bat-nhi/ th/khoa-hoc/bat-nhi-1/ th/khoa-hoc/bat-nhi-3/
+triết học khắc kỷ ; marcus aurelius seneca epictetus ; stoic | th/khe/khac-ky/ th/khoa-hoc/khac-ky-1/ th/khoa-hoc/khac-ky-2/
+so sánh các tôn giáo ; điểm chung của các đạo ; tìm hiểu tôn giáo ; đạo nào tốt | th/khoa-hoc/giao-thoa-0/ th/khe/ th/giao-thoa/
+trò chơi tĩnh tâm cho trẻ ; dạy bé thở chậm bình tĩnh | th/goc-tre/ th/goc-tre/gtr-01/ dn/khoa-hoc/gia-dinh-2-8/tuan-10/t10-goc-binh-tinh/
+
+## Ăn, ngủ, vận động
+khó ngủ trằn trọc ; nằm hoài không ngủ được ; ngủ không ngon giấc ; đêm nào cũng thức ; trị mất ngủ | av/ngu-nghi/ve-sinh-giac-ngu/ av/ngu-nghi/mat-ngu-man-tinh/ dn/khoa-hoc/cham-tam-tri-co-ban/tuan-5/giac-ngu/
+ngủ bao nhiêu tiếng một ngày ; mỗi đêm cần ngủ mấy tiếng | av/ngu-nghi/gio-ngu/
+làm ca đêm ngủ sao cho đủ ; đi làm ca ăn uống thế nào | dn/khoa-hoc/15-phut-moi-ngay/tuan-1/ngu-du-khi-lam-ca/ dn/khoa-hoc/15-phut-moi-ngay/tuan-1/an-uong-khi-lam-ca/
+giảm cân ; làm sao cho ốm bớt ; ăn kiêng giảm mỡ bụng | av/hieu-dung/ngo-nhan-nhin-an/ av/an-uong/dia-an/ av/van-dong/phut-van-dong/
+nhịn ăn gián đoạn 16:8 ; nhịn ăn sáng có tốt không | av/phuong-phap/nhin-an-gian-doan/ av/hieu-dung/ngo-nhan-nhin-an/ th/khoa-hoc/than-the-3/
+ăn uống lành mạnh thế nào ; ăn gì cho khỏe ; một bữa ăn cân đối gồm gì | av/an-uong/dia-an/ av/an-uong/sieu-che-bien/ av/bat-dau/
+uống nước bao nhiêu lít một ngày | av/an-uong/nuoc/
+ăn nhiều đường có hại không ; uống trà sữa nước ngọt nhiều ; bớt đồ ngọt | av/an-uong/duong-tu-do/
+uống bia rượu bao nhiêu là nhiều ; bỏ rượu ; chồng nhậu hoài | av/an-uong/ruou-bia/ dn/khoa-hoc/cham-tam-tri-co-ban/tuan-9/ruou-bia-man-hinh/
+ăn mì gói xúc xích đồ hộp có hại không ; đồ ăn chế biến sẵn | av/an-uong/sieu-che-bien/
+ăn chay có đủ chất không ; ăn thuần chay | av/phuong-phap/an-dua-tren-thuc-vat/ av/an-uong/dam/
+cần bao nhiêu chất đạm protein ; ăn trứng thịt bao nhiêu | av/an-uong/dam/
+ăn dặm cho bé ; bé bắt đầu ăn cháo bột khi nào | av/tuoi/an-dam/
+bà bầu ăn uống sao ; cho con bú kiêng gì ; mang thai ăn gì tốt cho con | av/tuoi/mang-thai-cho-bu/
+bé biếng ăn ; con kén ăn ; trẻ 2 tuổi ăn gì | av/tuoi/tre-nho/ av/tuoi/mam-non/
+trẻ tiểu học ăn ngủ vận động ; con béo phì thừa cân | av/tuoi/tieu-hoc/
+bao nhiêu phút tập thể dục một tuần ; mỗi ngày đi bộ bao nhiêu bước ; lười tập thể dục bắt đầu từ đâu | av/van-dong/phut-van-dong/ av/phuong-phap/7000-buoc-vilpa/ dn/khoa-hoc/van-dong-an-toan/
+đau lưng mỏi cổ vì ngồi nhiều ; ngồi máy tính lâu mỏi vai gáy | av/van-dong/ngoi-lau/ dn/khoa-hoc/van-dong-an-toan/tuan-2/ngoi-it-lai/ dn/khoa-hoc/15-phut-moi-ngay/tuan-1/nghi-ngan-gian-co/
+người già tập thể dục ; bố mẹ già bị ngã ; phòng té ngã cho người cao tuổi ; tập thăng bằng | dn/khoa-hoc/van-dong-an-toan/tuan-9/phong-te-nga/ dn/khoa-hoc/van-dong-an-toan/tuan-5/thang-bang/ av/van-dong/suc-manh-thang-bang/
+tuổi mãn kinh bốc hỏa ; tiền mãn kinh | av/tam-sinh-ly/man-kinh/
+đàn ông mãn dục ; giảm testosterone tuổi trung niên | av/tam-sinh-ly/man-duc/
+sống khỏe khi già ; chống lão hóa | av/tam-sinh-ly/lao-hoa/ av/tuoi/cao-tuoi/
+
+## Sơ cứu, an toàn
+bị bỏng thì làm gì ; phỏng dầu sôi bôi kem đánh răng được không | hs/cach-hoc-cach-nghi/hs-40/ dn/khoa-hoc/nha-gon-nha-an-toan/tuan-4/bao-tri-va-so-cuu/
+hóc xương mắc nghẹn ; người lớn bị hóc thức ăn | hs/cach-hoc-cach-nghi/hs-38/
+em bé bị hóc sặc ; bé nuốt dị vật | hs/cach-hoc-cach-nghi/hs-39/
+dấu hiệu đột quỵ ; méo miệng yếu tay | hs/cach-hoc-cach-nghi/hs-42/
+hô hấp nhân tạo ép tim ; người bất tỉnh ngừng thở | hs/cach-hoc-cach-nghi/hs-07/ hs/cach-hoc-cach-nghi/hs-41/
+bị rắn cắn | hs/cach-hoc-cach-nghi/hs-77/
+con co giật khi sốt ; sơ cứu động kinh | hs/cach-hoc-cach-nghi/hs-74/
+say nắng sốc nhiệt ; làm việc ngoài trời nắng nóng | hs/cach-hoc-cach-nghi/hs-76/ dn/khoa-hoc/15-phut-moi-ngay/tuan-1/lam-viec-khi-nong/
+chảy máu nhiều cầm máu sao | hs/cach-hoc-cach-nghi/hs-73/
+dị ứng nặng sốc phản vệ | hs/cach-hoc-cach-nghi/hs-75/
+phòng đuối nước cho trẻ | hs/cach-hoc-cach-nghi/hs-14/ dn/khoa-hoc/gia-dinh-2-8/tuan-21/g21-gan-nuoc-co-nguoi-lon/ hs/khoa-hoc/kh-59/
+cất thuốc trong nhà sao cho trẻ không lấy được | hs/cach-hoc-cach-nghi/hs-15/
+nón bảo hiểm cho bé ; ghế ngồi ô tô cho trẻ em | hs/cach-hoc-cach-nghi/hs-17/
+
+## Mạng, lừa đảo, AI
+đặt mật khẩu mạnh ; bị hack facebook ; bảo vệ tài khoản ngân hàng | hs/cach-hoc-cach-nghi/hs-28/ hs/cach-hoc-cach-nghi/hs-05/ kn/bai-hoc/k10-mat-khau-va-thong-tin-ca-nhan/
+nhận cuộc gọi lừa đảo ; giả danh công an gọi điện ; nhấp nhầm link lạ ; nhận biết lừa đảo qua mạng | hs/cach-hoc-cach-nghi/hs-29/ kn/bai-hoc/k10-nhan-ra-lua-dao-qua-email-tin-nhan/ hs/cach-hoc-cach-nghi/hs-65/
+tin này thật hay giả ; kiểm tra tin trên facebook ; vì sao tin giả lan nhanh | hs/cach-hoc-cach-nghi/hs-32/ hs/cach-hoc-cach-nghi/ln-03/
+sao lưu ảnh điện thoại ; mất điện thoại mất hết hình | hs/cach-hoc-cach-nghi/hs-30/
+dùng ai chatgpt đúng cách ; để chatgpt viết báo cáo | kn/bai-hoc/k10-dung-ai-an-toan/ hs/cach-hoc-cach-nghi/hs-32/
+
+## Học, khoa học, toán, sử
+học hoài không nhớ ; học trước quên sau ; cách học thuộc bài nhanh ; ôn thi hiệu quả | dn/khoa-hoc/tu-hoc-tu-quan/tuan-4/on-tap-nho-lau/ hs/cach-hoc-cach-nghi/ch-02/ hs/cach-hoc-cach-nghi/ch-10/
+mất tập trung khi học ; học được 5 phút là cầm điện thoại | dn/khoa-hoc/tu-hoc-tu-quan/tuan-5/tap-trung-va-dien-thoai/
+sắp thi lo quá ; hồi hộp phòng thi | dn/khoa-hoc/tu-hoc-tu-quan/tuan-7/thi-cu/ dn/khoa-hoc/tu-hoc-tu-quan/tuan-4/on-tap-nho-lau/
+ghi chép bài sao cho hiệu quả ; cách ghi chú khi đọc sách | hs/cach-hoc-cach-nghi/ch-09/ dn/khoa-hoc/tu-hoc-tu-quan/tuan-3/doc-va-ghi-chu/
+người đi làm bận rộn tự học khi nào ; lớn tuổi muốn học lại | hs/cach-hoc-cach-nghi/ch-11/ hs/nguoi-lon/ hs/cach-hoc-cach-nghi/
+hay trì hoãn ; lười học lười làm | hs/doc-p4c/doc-79/ dn/khoa-hoc/hieu-minh/tuan-7/muc-tieu-va-tro-ngai/
+con sợ toán ; dạy toán cho con ở nhà ; con học yếu toán | hs/toan/ hs/hoc-cung-con/
+thí nghiệm khoa học tại nhà cho bé ; dạy con khoa học | hs/khoa-hoc/ hs/nha-khoa-hoc/ hs/hoc-cung-con/
+học lịch sử cho dễ ; dạy con lịch sử ; lịch sử việt nam cho trẻ | hs/hoi-nguon/ hs/cach-hoc-cach-nghi/ls-01/
+con viết văn dở ; dạy con viết văn tả ; con đọc không hiểu | hs/doc-p4c/ hs/doc-p4c/doc-25/ hs/doc-p4c/doc-11/
+triết học cho người mới ; học triết bắt đầu từ đâu | hs/cach-hoc-cach-nghi/tr-01/ hs/cac-mon/
+tâm lý học cơ bản | hs/cach-hoc-cach-nghi/tl-01/ hs/cac-mon/
+vì sao có mùa đông mùa hè | hs/cach-hoc-cach-nghi/tv-03/
+
+phân số là gì ; dạy phân số ;  học phân số bằng chia bánh | hs/toan/toan-09/ hs/toan/toan-11/ hs/toan/
+## Tiếng Anh
+mất gốc tiếng anh ; học lại tiếng anh từ đầu ; người lớn tự học tiếng anh | ta/ielts/pronunciation/ ta/ielts/4-5/ ta/ielts/
+mới học ielts ; lộ trình tự học ielts ; ielts cho người bắt đầu | ta/ielts/ ta/ielts/4-5/ ta/ielts/pronunciation/
+ielts 5.0 ; từ 4.0 lên 5.0 | ta/ielts/4-5/ ta/ielts/5-6/
+ielts 6.0 ; từ 5.0 lên 6.0 ; ielts 5.5 | ta/ielts/5-6/ ta/ielts/6-65/
+ielts 6.5 ; từ 6.0 lên 6.5 | ta/ielts/6-65/ ta/ielts/65-75/
+ielts 7.0 7.5 ; từ 6.5 lên 7.5 | ta/ielts/65-75/ ta/ielts/75-8/
+ielts 8.0 ; từ 7.5 lên 8.0 | ta/ielts/75-8/
+dạy tiếng anh cho con ở nhà ; tiếng anh trẻ em tiểu học ; bé mới học tiếng anh ; tiếng anh lớp 1 lớp 2 | ta/kids/ ta/kids/starters/ ta/kids/stories/
+truyện song ngữ cho bé ; đọc truyện tiếng anh cho con | ta/kids/stories/ ta/kids/
+phát âm tiếng anh sai ; nói tiếng anh người ta không hiểu ; luyện phát âm chuẩn | ta/ielts/pronunciation/ ta/ielts/pronunciation/01-english-vs-vietnamese/ ta/ielts/pronunciation/03-reading-ipa/
+phân biệt i ngắn i dài ship sheep | ta/ielts/pronunciation/18-ee-ih/ ta/ielts/pronunciation/
+trọng âm từ nhấn chỗ nào | ta/ielts/pronunciation/25-word-stress-2-syllables/ ta/ielts/pronunciation/26-word-stress-longer/ ta/ielts/pronunciation/28-sentence-stress-rhythm/
+tiếng anh giao tiếp hằng ngày ; kể về việt nam bằng tiếng anh ; nói chuyện với khách tây | ta/viet-nam/
+
+## Đi làm
+viết hồ sơ xin việc ; làm cv cho sinh viên mới ra trường ; sơ yếu xin việc | kn/bai-hoc/k2-viet-cv-dau-tien/ kn/bai-hoc/k7-doc-tin-tuyen-dung/ kn/lo-trinh/n2/
+phỏng vấn xin việc trả lời sao ; phỏng vấn hay bị run | kn/bai-hoc/k2-chuan-bi-phong-van/ kn/bai-hoc/k2-ke-vi-du-star/
+mới đi làm tuần đầu cần làm gì ; thử việc sao cho đậu ; nhân viên mới | kn/bai-hoc/k2-giao-tiep-tuan-dau/ kn/bai-hoc/k7-ke-hoach-90-ngay/ kn/lo-trinh/n3/
+công việc quá nhiều không biết làm gì trước ; bị giao nhiều việc cùng lúc ; trễ deadline ; quản lý thời gian | kn/bai-hoc/k5-sap-uu-tien-nhieu-viec/ kn/bai-hoc/k5-ghi-viec-va-bao-som/ kn/ky-nang/k5/
+viết mail cho sếp cho khách ; email công việc | kn/bai-hoc/k2-viet-email-cong-viec/
+báo cáo công việc với sếp ; viết báo cáo ngắn gọn | kn/bai-hoc/k2-bao-cao-tien-do/
+làm việc nhóm không hợp nhau ; đồng nghiệp khó chịu ; cãi nhau với đồng nghiệp | kn/bai-hoc/k8-phoi-hop-dong-nghiep/ kn/bai-hoc/k8-doi-thoai-kho/ kn/bai-hoc/k8-go-bat-dong-chuyen-mon/
+lần đầu làm sếp ; mới lên trưởng nhóm ; được lên quản lý tổ trưởng ; quản lý nhân viên | kn/bai-hoc/k7-tu-chuyen-vien-thanh-quan-ly/ kn/bai-hoc/k9-giao-viec-va-theo-doi/ kn/lo-trinh/n5/
+nhân viên không nghe lời ; giao việc cho nhân viên | kn/bai-hoc/k9-giao-viec-va-theo-doi/ kn/bai-hoc/k8-doi-thoai-kho/
+chọn nghề gì ; không biết học ngành gì ; định hướng nghề nghiệp cho con | kn/bai-hoc/k7-hieu-minh-chon-huong/ kn/lo-trinh/n2/ kn/lo-trinh/n1/
+muốn đổi nghề ; chán việc muốn nhảy việc | kn/bai-hoc/k7-lam-moi-nghe-nghiep/ kn/bai-hoc/k7-hieu-minh-chon-huong/
+khách khó tính phàn nàn khiếu nại ; khách chửi | kn/bai-hoc/k3-xu-ly-yeu-cau-khach-hang/ kd/bai/khieu-nai-doi-tra/
+thuyết trình trước đám đông ; nói trước đông người bị run | kn/ky-nang/k2/ hs/doc-p4c/doc-37/
+học nghề thợ ; mới học nghề | dn/khoa-hoc/vung-nghe/ dn/khoa-hoc/vung-nghe/tuan-2/hoc-tay-nghe/
+
+## Quyền lợi người lao động
+bị đuổi việc ; công ty cho nghỉ việc đột ngột ; bị chấm dứt hợp đồng | tn/bai/tro-cap-thoi-viec-mat-viec/ tn/bai/hop-dong-lao-dong/ tn/bai/giu-bang-chung/
+công ty không trả lương ; chủ nợ lương quỵt lương ; bị trừ lương | tn/bai/giu-bang-chung/ tn/bai/tien-luong-lam-them-gio/ tn/bai/hop-dong-lao-dong/
+lương làm thêm giờ tính sao ; làm chủ nhật ngày lễ lương mấy lần ; lương tối thiểu | tn/bai/tien-luong-lam-them-gio/
+công ty không ký hợp đồng ; thử việc mấy tháng ; công ty giữ bằng gốc | tn/bai/hop-dong-lao-dong/
+mang thai công ty cho nghỉ ; chế độ sinh con ; nghỉ sinh | tn/bai/lao-dong-nu/
+tai nạn khi đang làm việc ; bị thương ở công trường ; té gãy chân khi làm việc ai trả viện phí | tn/bai/tai-nan-lao-dong/
+đi nhật hàn đài loan làm việc ; xuất khẩu lao động phí bao nhiêu ; công ty môi giới lừa | tn/bai/di-lam-viec-o-nuoc-ngoai/ tn/bai/truoc-khi-di-nuoc-ngoai/
+đóng bảo hiểm xã hội tự nguyện ; không đi làm công ty đóng bhxh | tn/bai/bhxh-tu-nguyen/ tn/bai/lao-dong-tu-do/
+chạy grab shipper có quyền lợi gì ; làm phụ hồ giúp việc | tn/bai/lao-dong-tu-do/ tn/bai/bhxh-tu-nguyen/
+bị quấy rối tình dục ở công ty ; sếp sàm sỡ đụng chạm nhân viên ; bị phân biệt đối xử | tn/bai/phan-biet-doi-xu-quay-roi/ dn/khoa-hoc/tu-tin-an-toan/tuan-4/khi-bi-quay-roi/
+việc nhẹ lương cao campuchia ; bị lừa sang campuchia ; bị ép làm việc | tn/nhom/mua-ban-nguoi/ dn/khoa-hoc/tu-tin-an-toan/tuan-8/bay-viec-lam/
+chưa đủ 18 tuổi đi làm được không ; con 15 tuổi đi làm thêm | hs/cong-dan/cd-22/ tn/nhom/tre-em/
+người khuyết tật xin việc ; hỗ trợ người khuyết tật | tn/nhom/khuyet-tat/ dn/khoa-hoc/tu-lap-tung-buoc/ dn/khoa-hoc/tu-lap-tung-buoc/tuan-9/quyen-va-ho-tro/
+
+## Buôn bán nhỏ
+muốn kinh doanh nhỏ bắt đầu từ đâu ; ít vốn nên buôn bán gì ; khởi nghiệp vốn nhỏ | kd/lo-trinh/ kd/nganh-nghe/ kd/chu-de/kiem-chung/
+giấy phép kinh doanh làm ở đâu ; thủ tục mở hộ kinh doanh ; mở quán có cần đăng ký không | kd/bai/dang-ky-ho-kinh-doanh/ kd/chu-de/phap-ly/
+hộ kinh doanh đóng thuế bao nhiêu ; bán tạp hóa có phải đóng thuế ; doanh thu bao nhiêu phải nộp thuế | kd/bai/thue-ho-kinh-doanh-2026/ kd/chu-de/thue/
+bán shopee tiktok đóng thuế ; bán facebook có phải khai thuế | kd/bai/ban-tren-san-tmdt-thue/ kd/bai/ban-qua-mang-xa-hoi-tu-khai-thue/ kd/bai/thue-ho-kinh-doanh-2026/
+thuế cho thuê nhà ; cho thuê trọ nộp thuế bao nhiêu | kd/bai/thue-cho-thue-nha-phong-tro/
+mở quán cà phê ; mở tiệm cafe nhỏ | kd/bai/nganh-ca-phe/ kd/nganh-nghe/
+bán đồ ăn cần giấy tờ gì ; giấy chứng nhận vệ sinh an toàn thực phẩm | kd/bai/an-toan-thuc-pham-quan-an/ kd/chu-de/phap-ly/
+mở tiệm tóc spa làm móng | kd/bai/nganh-spa-toc-nail/ kd/bai/hoa-chat-an-toan-tiem-toc-nail/ kd/bai/nganh-nghe-co-dieu-kien/
+định giá sản phẩm ; bán giá nào thì lời ; tính tiền lời | kd/bai/gia-von-gia-ban-tien-loi/ kd/bai/dinh-gia-ban/
+bán không ai mua ; quán vắng khách ; buôn bán thua lỗ ; có nên dẹp tiệm | kd/bai/dau-hieu-lo-that/ kd/bai/dong-cua-dung-cach/
+lập công ty hay hộ cá thể ; khi nào lên công ty | kd/bai/ho-kinh-doanh-hay-cong-ty/ kd/bai/ho-kinh-doanh-va-cong-ty/
+khách đặt hàng rồi không nhận ; khách boom hàng ; khách đòi trả hàng | kd/bai/doi-tra-hoan-hang-bom-hang/ kd/bai/khieu-nai-doi-tra/
+
+## Nhà mình và thiên nhiên
+phân loại rác ra sao ; rác nào tái chế được ; bỏ rác hữu cơ vô cơ | bv/nha-minh/nl-07/ bv/nha-minh-nhe-tay/nh-02/ hs/cach-hoc-cach-nghi/hs-20/
+giảm tiền điện ; máy lạnh tốn điện quá ; tiết kiệm điện | bv/nha-minh/nl-13/ hs/cach-hoc-cach-nghi/hs-56/ bv/nha-minh-nhe-tay/nh-05/
+không khí ô nhiễm bụi mịn ; đeo khẩu trang chống bụi | bv/nha-minh/nl-10/
+nhà nóng hầm hập ; làm mát nhà không cần máy lạnh | bv/nha-minh/nl-18/ bv/nha-minh/nl-17/
+giảm túi nilon rác nhựa ; đi chợ không dùng bao ni lông ; bớt dùng đồ nhựa | bv/nha-minh/nl-05/ bv/nha-minh-nhe-tay/nh-04/ hs/cach-hoc-cach-nghi/hs-54/
+hàng xóm gây ồn ; tiếng ồn ban đêm | bv/nha-minh/nl-09/
+đựng thức ăn nóng bằng hộp xốp túi nhựa | bv/nha-minh/nl-06/
+động vật hoang dã việt nam ; con vật sắp tuyệt chủng ; loài đặc hữu | bv/loai-viet-nam/ bv/loai-viet-nam/lo-01/ bv/loai-viet-nam/lo-02/
+cho con chơi với thiên nhiên ; dẫn con đi công viên quan sát ; con thích cây cỏ côn trùng | bv/so-thien-nhien/ bv/hoc-cung-con/ bv/so-thien-nhien/tn-01/
+chim bị thương rơi xuống sân ; nhặt được động vật con | bv/nhan-ai-dong-vat/dv-06/ bv/nhan-ai-dong-vat/
+nuôi chó mèo trong nhà cần biết gì ; dạy con thương động vật | bv/nhan-ai-dong-vat/

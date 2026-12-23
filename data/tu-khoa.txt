@@ -1,0 +1,310 @@
+# Từ người đọc hay dùng mà tựa bài không nhắc tới. Viết tay. Mỗi dòng: mã/đường-dẫn | từ ; từ ; …
+dn/khoa-hoc/15-phut-moi-ngay/tuan-1/ngu-du-khi-lam-ca/ | làm ca đêm ; ca khuya ; đổi ca ; ngủ ban ngày ; tăng ca về trễ
+dn/khoa-hoc/15-phut-moi-ngay/tuan-1/an-uong-khi-lam-ca/ | cơm hộp ; suất ăn công nhân ; bỏ bữa ; ca đêm ăn gì
+dn/khoa-hoc/15-phut-moi-ngay/tuan-1/lam-viec-khi-nong/ | nắng gắt ; công trường ; say nắng ; mất nước ; phụ hồ
+dn/khoa-hoc/15-phut-moi-ngay/tuan-1/nghi-ngan-gian-co/ | mỏi vai ; đau cổ ; đứng cả ngày ; giãn cơ ; đau lưng
+dn/khoa-hoc/15-phut-moi-ngay/tuan-2/do-bao-ho-tieng-on/ | nút tai ; điếc tai ; máy ồn ; găng tay ; kính bảo hộ ; khẩu trang ; mũ bảo hộ
+dn/khoa-hoc/15-phut-moi-ngay/tuan-2/nhan-ra-nguy-co/ | tai nạn lao động ; máy móc nguy hiểm ; an toàn nhà máy
+dn/khoa-hoc/15-phut-moi-ngay/tuan-2/dung-viec-va-bao-cao/ | từ chối việc nguy hiểm ; máy hỏng ; báo quản đốc
+dn/khoa-hoc/15-phut-moi-ngay/tuan-2/len-mot-bac/ | tăng lương ; thăng tiến ; học thêm nghề ; công nhân lâu năm
+dn/khoa-hoc/15-phut-moi-ngay/tuan-3/chia-luong/ | phiếu lương ; lãnh lương xong ; chia tiền
+dn/khoa-hoc/15-phut-moi-ngay/tuan-3/tranh-bay-tien/ | hụi ; chơi hụi ; đa cấp ; cờ bạc ; cá độ ; việc nhẹ lương cao ; đặt cọc xin việc
+dn/khoa-hoc/15-phut-moi-ngay/tuan-4/gan-con-khi-o-xa/ | con ở quê ; gửi con cho ông bà ; gọi video ; xa con
+dn/khoa-hoc/15-phut-moi-ngay/tuan-4/khi-qua-tai/ | mệt mỏi ; đuối sức ; muốn bỏ hết ; kiệt sức
+dn/khoa-hoc/cham-tam-tri-co-ban/tuan-3/neo-lai/ | hoảng loạn ; hồi hộp ; tim đập nhanh ; mất bình tĩnh ; cơn giận
+dn/khoa-hoc/cham-tam-tri-co-ban/tuan-4/viec-nho-co-y-nghia/ | không có động lực ; chán đời ; nằm dài cả ngày ; mất hứng
+dn/khoa-hoc/cham-tam-tri-co-ban/tuan-6/lo-lang-vong-vo/ | overthinking ; nghĩ nhiều ; lo xa ; bất an
+dn/khoa-hoc/cham-tam-tri-co-ban/tuan-7/giai-quyet-van-de/ | bế tắc ; không biết phải làm sao ; rối trí
+dn/khoa-hoc/cham-tam-tri-co-ban/tuan-8/ket-noi/ | cô đơn ; tâm sự ; người lắng nghe ; bạn thân ; lẻ loi
+dn/khoa-hoc/cham-tam-tri-co-ban/tuan-9/ruou-bia-man-hinh/ | nghiện rượu ; nhậu nhẹt ; giải sầu ; nghiện game ; lướt điện thoại
+dn/khoa-hoc/gia-dinh-0-2/tuan-1/nhan-ra-loi-giao/ | em bé ê a ; bé nhìn mẹ ; tương tác với con
+dn/khoa-hoc/gia-dinh-0-2/tuan-3/goi-ten/ | dạy bé nói ; chậm nói ; bập bẹ ; vốn từ
+dn/khoa-hoc/gia-dinh-0-2/tuan-7/van-dong-do-choi-tu-lam/ | tập bò ; tập đi ; nằm sấp ; đồ chơi tự làm
+dn/khoa-hoc/gia-dinh-0-2/tuan-8/khi-con-khoc-khi-bo-me-met/ | quấy đêm ; trầm cảm sau sinh ; ru ngủ ; thức đêm chăm con ; rung lắc
+dn/khoa-hoc/gia-dinh-10-14/tuan-3/thoa-thuan-nha-minh/ | giờ giấc của con ; con không nghe lời ; phạt con ; kỷ luật
+dn/khoa-hoc/gia-dinh-10-14/tuan-4/giai-quyet-van-de-cung-nhau/ | con cãi lại ; con bướng ; tranh cãi với con
+dn/khoa-hoc/gia-dinh-10-14/tuan-5/dien-thoai-va-mang-xa-hoi/ | tiktok ; facebook ; nghiện game ; có nên mua điện thoại cho con ; giờ dùng máy
+dn/khoa-hoc/gia-dinh-10-14/tuan-6/ban-be-ruou-bia-thuoc-la/ | vape ; pod ; hút thuốc ; bạn xấu ; rủ rê ; có hại
+dn/khoa-hoc/gia-dinh-10-14/tuan-7/cam-xuc-va-tuong-lai/ | con buồn ; con khép kín ; con trầm cảm ; con áp lực học
+dn/khoa-hoc/gia-dinh-2-8/tuan-1/t1-minh-tu-lam-duoc/ | tự mặc đồ ; tự xúc ăn ; tự đánh răng ; tự lập
+dn/khoa-hoc/gia-dinh-2-8/tuan-2/t2-thu-sai-thu-lai/ | con dễ bỏ cuộc ; con sợ sai ; kiên trì
+dn/khoa-hoc/gia-dinh-2-8/tuan-4/g4-dung-tho-noi/ | ăn vạ ; cáu gắt ; la hét ; đánh bạn ; kiềm chế
+dn/khoa-hoc/gia-dinh-2-8/tuan-4/t4-truoc-trong-sau/ | chuẩn bị đồ ; con cẩu thả ; quên đồ
+dn/khoa-hoc/gia-dinh-2-8/tuan-6/g6-nhan-loi-va-sua-loi/ | xin lỗi ; làm sai ; đổ lỗi ; không nhận lỗi
+dn/khoa-hoc/gia-dinh-2-8/tuan-9/g9-di-cham-an-cham/ | con ăn nhanh ; hấp tấp
+dn/khoa-hoc/gia-dinh-2-8/tuan-14/t14-mot-phut-dai-bao-lau/ | con lề mề ; chậm chạp ; dạy con về thời gian
+dn/khoa-hoc/gia-dinh-2-8/tuan-17/g17-moi-nguoi-mot-khac/ | chê bạn ; tôn trọng khác biệt ; so sánh con
+dn/khoa-hoc/gia-dinh-2-8/tuan-19/g19-vui-khi-ban-lam-duoc/ | ganh tị ; ghen tị ; con hiếu thắng ; thua là khóc
+dn/khoa-hoc/gia-dinh-2-8/tuan-22/g22-hoi-truoc-khi-muon/ | lấy đồ của bạn ; ăn cắp vặt ; lấy trộm
+dn/khoa-hoc/gia-dinh-va-cong-dong/tuan-1/ong-ba-va-chuyen-gia-dinh/ | sống chung với bố mẹ chồng ; ông bà chiều cháu ; mẹ chồng nàng dâu ; khác cách dạy
+dn/khoa-hoc/gia-dinh-va-cong-dong/tuan-2/ho-hang-hang-xom/ | nhờ hàng xóm ; ai trông con giúp ; họ hàng
+dn/khoa-hoc/hieu-minh/tuan-1/minh-la-ai/ | điểm mạnh ; không biết mình giỏi gì ; so sánh với bạn
+dn/khoa-hoc/hieu-minh/tuan-3/cam-xuc-tuoi-moi-lon/ | thất tình ; crush ; hay buồn ; dễ khóc ; tuổi mới lớn
+dn/khoa-hoc/hieu-minh/tuan-6/mang-xa-hoi-va-hinh-anh-ban-than/ | tự ti ngoại hình ; mập ; xấu ; mụn ; sống ảo ; like
+dn/khoa-hoc/hieu-minh/tuan-7/muc-tieu-va-tro-ngai/ | trì hoãn ; đặt mục tiêu ; bỏ cuộc giữa chừng
+dn/khoa-hoc/lon-len-an-toan/tuan-1/co-the-minh-dang-lon/ | kinh nguyệt ; vỡ giọng ; mộng tinh ; ngực ; băng vệ sinh
+dn/khoa-hoc/lon-len-an-toan/tuan-2/ranh-gioi-co-the/ | xâm hại ; đụng chạm ; vùng kín ; sờ vào người
+dn/khoa-hoc/lon-len-an-toan/tuan-3/an-toan-tren-mang/ | người lạ nhắn tin ; gửi ảnh ; kết bạn trên mạng ; mật khẩu
+dn/khoa-hoc/lon-len-an-toan/tuan-4/nhan-ra-lua-dao/ | người lạ cho quà ; dụ dỗ ; nạp thẻ ; trúng thưởng ; bắt cóc ; người xấu
+dn/khoa-hoc/lon-len-an-toan/tuan-7/an-toan-duong-nuoc-dien/ | qua đường ; đi xe đạp ; điện giật ; tắm sông ; đuối nước
+dn/khoa-hoc/nha-gon-nha-an-toan/tuan-1/ra-soat-an-toan/ | ổ cắm điện ; cầu thang ; ban công ; góc bàn nhọn ; bé té ngã
+dn/khoa-hoc/nha-gon-nha-an-toan/tuan-2/phong-chay-va-thoat-nan/ | cháy nổ ; bình chữa cháy ; sạc xe điện ; nhà ống ; chung cư mini ; lối thoát
+dn/khoa-hoc/nha-gon-nha-an-toan/tuan-3/nha-gon-bua-an-toan/ | tủ lạnh ; đồ ăn thừa ; ngộ độc thực phẩm ; rã đông ; dọn nhà
+dn/khoa-hoc/nha-gon-nha-an-toan/tuan-4/bao-tri-va-so-cuu/ | tủ thuốc ; vệ sinh máy lạnh ; bảo dưỡng ; băng gạc
+dn/khoa-hoc/tien-nha-minh/tuan-2/2b-can-hay-muon/ | đòi mua đồ chơi ; vòi vĩnh ; mua sắm bốc đồng ; đòi quà
+dn/khoa-hoc/tien-nha-minh/tuan-3/3a-quy-khan-cap/ | thất nghiệp ; ốm đau ; chuyện bất ngờ ; tiền phòng thân
+dn/khoa-hoc/tien-nha-minh/tuan-3/3b-hu-ba-ngan/ | tiền lì xì ; heo đất ; ống heo ; tiền tiêu vặt
+dn/khoa-hoc/tien-nha-minh/tuan-4/4a-vay-an-toan/ | mua trả góp ; vay nóng ; trả nợ ; nợ nần
+dn/khoa-hoc/tien-nha-minh/tuan-5/5a-di-cho-co-ke-hoach/ | thực đơn tuần ; tiền ăn ; mua đồ ăn ; siêu thị
+dn/khoa-hoc/tu-hoc-tu-quan/tuan-1/muc-tieu-hoc-ky/ | mới vào đại học ; điểm kém ; rớt môn
+dn/khoa-hoc/tu-hoc-tu-quan/tuan-2/lich-tuan/ | thời khóa biểu ; sắp xếp thời gian ; vừa học vừa làm
+dn/khoa-hoc/tu-hoc-tu-quan/tuan-6/lam-viec-nhom/ | bài tập nhóm ; bạn không làm bài ; thành viên lười
+dn/khoa-hoc/tu-hoc-tu-quan/tuan-9/tien-hoc-sinh-sinh-vien/ | sống xa nhà ; tiền trọ ; tiền ba mẹ gửi ; quản lý tiền
+dn/khoa-hoc/tu-tin-an-toan/tuan-2/noi-ro-ranh-gioi/ | từ chối ; ngại nói không ; cả nể
+dn/khoa-hoc/tu-tin-an-toan/tuan-3/thoat-ra-keu-cuu/ | bị theo dõi ; bị bám theo ; tự vệ ; kêu cứu
+dn/khoa-hoc/tu-tin-an-toan/tuan-5/di-lai-an-toan/ | đi đêm một mình ; đi xe ôm ; về khuya
+dn/khoa-hoc/tu-tin-an-toan/tuan-6/an-toan-tren-mang/ | lộ ảnh nóng ; tống tiền ; dọa tung ảnh ; ảnh nhạy cảm
+dn/khoa-hoc/tu-tin-an-toan/tuan-7/quan-he-lanh-manh/ | người yêu kiểm soát ; bạn trai ghen ; yêu đương ; chia tay
+dn/khoa-hoc/tu-tin-an-toan/tuan-9/tien-cua-minh/ | phụ nữ tự chủ tài chính ; tiền riêng ; phụ thuộc chồng
+dn/khoa-hoc/tu-lap-tung-buoc/ | con tự kỷ ; chậm phát triển ; khuyết tật trí tuệ ; người khuyết tật
+dn/khoa-hoc/tu-lap-tung-buoc/tuan-9/quyen-va-ho-tro/ | trợ cấp khuyết tật ; giấy xác nhận khuyết tật
+dn/khoa-hoc/van-dong-an-toan/tuan-1/bat-dau-an-toan/ | mới ốm dậy ; mới khỏi bệnh ; huyết áp cao tập ; tiểu đường tập ; lâu rồi không tập
+dn/khoa-hoc/van-dong-an-toan/tuan-4/suc-chan/ | yếu chân ; đau gối ; khó đứng dậy
+dn/khoa-hoc/van-dong-an-toan/tuan-7/di-bo-tang-dan/ | tập đi lại ; đi bộ buổi sáng ; mẹ già tập đi
+dn/khoa-hoc/van-dong-an-toan/tuan-8/gian-co-khop/ | cứng khớp ; đau khớp ; khô khớp ; tập dẻo
+dn/khoa-hoc/viec-nha-chia-deu/tuan-1/1a-nhin-thay-moi-viec/ | chồng lười ; nội trợ ; làm hết một mình ; không ai phụ
+dn/khoa-hoc/viec-nha-chia-deu/tuan-2/2a-chia-lai-cong-bang/ | chồng không phụ ; phân công ; một mình làm hết
+dn/khoa-hoc/vo-chong-dong-long/tuan-1/hai-nguoi-mot-doi/ | khác quan điểm dạy con ; vợ chiều chồng nghiêm ; bất đồng nuôi con
+dn/khoa-hoc/vo-chong-dong-long/tuan-2/cam-on-va-dap-lai/ | hôn nhân nhạt ; hết tình cảm ; vợ chồng lạnh nhạt ; hâm nóng
+dn/khoa-hoc/vo-chong-dong-long/tuan-4/khi-nong-gian/ | chiến tranh lạnh ; giận dỗi ; ly hôn ; làm hòa
+dn/khoa-hoc/vung-nghe/tuan-7/quyen-co-ban/ | thực tập không lương ; học việc có lương không ; làm thêm bị ép
+dn/khoa-hoc/vung-nghe/tuan-6/hoi-bao-cao-gop-y/ | bị thợ cả mắng ; sợ hỏi ; bị chê
+av/an-uong/caffeine/ | cà phê buổi chiều ; bò húc ; trà đặc ; tỉnh ngủ ; mấy ly một ngày ; mất ngủ vì cà phê
+av/an-uong/dam/ | protein ; thịt ; cá ; trứng ; đậu hũ ; whey ; tập gym
+av/an-uong/dia-an/ | khẩu phần ; rau ; cơm ; ăn cân đối ; tinh bột ; eat clean ; thực đơn
+av/an-uong/duong-tu-do/ | nước ngọt ; trà sữa ; bánh kẹo ; đồ ngọt ; tiểu đường ; sâu răng
+av/an-uong/muoi/ | nước mắm ; mì tôm ; huyết áp cao ; ăn mặn ; bột nêm
+av/an-uong/nuoc/ | khát nước ; 2 lít nước ; nước ấm ; uống ít nước
+av/an-uong/ruou-bia/ | nhậu ; say xỉn ; nồng độ cồn ; giải rượu ; hại gan
+av/an-uong/sieu-che-bien/ | mì gói ; xúc xích ; đồ hộp ; snack ; thức ăn nhanh ; gà rán
+av/hieu-dung/ngo-nhan-detox/ | thải độc ; giải độc gan ; nước ép ; thanh lọc cơ thể
+av/hieu-dung/ngo-nhan-nhin-an/ | giảm cân nhanh ; giảm mỡ ; ăn kiêng ; béo bụng
+av/ngu-nghi/ve-sinh-giac-ngu/ | trằn trọc ; dễ ngủ hơn ; ngủ ngon ; uống gì dễ ngủ ; ngủ trưa ; thức khuya
+av/ngu-nghi/mat-ngu-man-tinh/ | mất ngủ lâu năm ; thuốc ngủ ; ngủ không sâu ; thức giấc giữa đêm
+av/ngu-nghi/gio-ngu/ | ngủ 5 tiếng ; ngủ ít ; ngủ nhiều ; ngủ nướng
+av/phuong-phap/7000-buoc-vilpa/ | 10000 bước ; 10.000 bước ; đếm bước chân ; đi bộ mỗi ngày
+av/phuong-phap/an-dua-tren-thuc-vat/ | ăn chay ; thuần chay ; rau củ ; bỏ thịt
+av/tam-sinh-ly/cang-thang/ | stress ; áp lực ; mệt mỏi ; xả stress
+av/tam-sinh-ly/lao-hoa/ | trẻ lâu ; sống thọ ; tuổi già ; sa sút trí nhớ
+av/tam-sinh-ly/man-kinh/ | bốc hỏa ; phụ nữ 50 ; tắt kinh ; nội tiết
+av/tam-sinh-ly/man-duc/ | nam giới 50 ; sinh lý nam ; testosterone
+av/tim-tro-giup/ | khám ở đâu ; gọi ai ; bác sĩ ; đường dây nóng
+av/tuoi/cao-tuoi/ | 65 tuổi ; 70 tuổi ; 80 tuổi ; ông bà ; ba mẹ già ; người già ăn gì
+av/tuoi/trung-nien/ | 40 tuổi ; 50 tuổi ; 60 tuổi ; khám sức khỏe định kỳ
+av/tuoi/truong-thanh-tre/ | 20 tuổi ; 30 tuổi ; dân văn phòng
+av/tuoi/nhu-nhi/ | sữa mẹ ; sữa công thức ; sơ sinh ; bú mẹ ; cho con bú
+av/tuoi/tre-nho/ | biếng ăn ; kén ăn ; 1 tuổi ; 2 tuổi ; cai sữa ; uống sữa gì
+av/tuoi/mam-non/ | 3 tuổi ; 4 tuổi ; 5 tuổi ; lười ăn rau
+av/tuoi/tieu-hoc/ | 7 tuổi ; 8 tuổi ; béo phì trẻ em ; thấp còi ; tăng chiều cao
+av/tuoi/vi-thanh-nien/ | cao lớn ; tăng chiều cao ; tuổi dậy thì ăn gì
+av/van-dong/phut-van-dong/ | tập gym ; chạy bộ ; thể dục ; lười vận động ; tập bao lâu
+av/van-dong/suc-manh-thang-bang/ | tập tạ ; cơ bắp ; loãng xương ; chống té
+av/van-dong/ngoi-lau/ | văn phòng ; đau lưng ; mỏi cổ vai gáy ; ngồi máy tính
+hs/cach-hoc-cach-nghi/ch-02/ | học vẹt ; học thuộc ; đọc lại nhiều lần ; tự kiểm tra
+hs/cach-hoc-cach-nghi/ch-11/ | bận rộn ; không có thời gian học ; học buổi tối ; vừa làm vừa học
+hs/cach-hoc-cach-nghi/ch-13/ | do dự ; không dám quyết ; lựa chọn khó
+hs/cach-hoc-cach-nghi/hs-06/ | gửi tiết kiệm ngân hàng ; tiền mất giá ; lãi ngân hàng
+hs/cach-hoc-cach-nghi/hs-14/ | bể bơi ; học bơi ; ao hồ ; chết đuối ; xô chậu nước
+hs/cach-hoc-cach-nghi/hs-15/ | uống nhầm thuốc ; tủ thuốc ; bé nuốt thuốc
+hs/cach-hoc-cach-nghi/hs-16/ | nước tẩy ; ký hiệu nguy hiểm ; nhãn hóa chất
+hs/cach-hoc-cach-nghi/hs-21/ | sửa điện thoại ; đồ hỏng ; bảo hành
+hs/cach-hoc-cach-nghi/hs-31/ | lộ thông tin cá nhân ; bán số điện thoại ; cuộc gọi quảng cáo ; luật dữ liệu
+hs/cach-hoc-cach-nghi/hs-34/ | vay ngân hàng ; mua trả góp ; vay mua nhà ; vay mua xe ; lãi suất vay
+hs/cach-hoc-cach-nghi/hs-36/ | đầu tư gì ; chứng khoán ; vàng ; danh mục đầu tư
+hs/cach-hoc-cach-nghi/hs-37/ | tiền ảo ; đa cấp ; sàn forex ; cam kết lợi nhuận ; bitcoin
+hs/cach-hoc-cach-nghi/hs-49/ | bếp than ; than tổ ong ; máy phát điện ; phòng kín ; ngạt khí ; sưởi
+hs/cach-hoc-cach-nghi/hs-50/ | chập điện ; ổ điện quá tải ; dây điện nóng
+hs/cach-hoc-cach-nghi/hs-56/ | mua tủ lạnh ; mua máy lạnh ; máy giặt ; hao điện
+hs/cach-hoc-cach-nghi/hs-64/ | wifi quán cà phê ; wifi miễn phí ; dùng mạng chùa
+hs/cach-hoc-cach-nghi/hs-65/ | deepfake ; giả giọng ; người thân cấp cứu chuyển tiền ; gọi video giả
+hs/cach-hoc-cach-nghi/hs-66/ | quét mã qr ; chuyển khoản nhầm ; mã giả
+hs/cach-hoc-cach-nghi/hs-69/ | chi tiêu ; kế hoạch tiền bạc ; lập ngân sách
+hs/cach-hoc-cach-nghi/hs-72/ | quỹ đầu tư ; phí quản lý quỹ ; chứng chỉ quỹ
+hs/cach-hoc-cach-nghi/tl-06/ | hay quên ; nhớ sai ; ký ức
+hs/cach-hoc-cach-nghi/tl-13/ | trầm cảm ; rối loạn lo âu ; bệnh tâm lý ; đi khám tâm lý
+hs/cach-hoc-cach-nghi/hh-13/ | chất bảo quản ; hữu cơ ; tự nhiên ; hóa chất độc
+hs/cong-dan/cd-20/ | mua hàng online ; hàng giả ; đặt hàng shopee ; bị giao sai hàng
+hs/cong-dan/cd-21/ | bằng lái ; xe máy điện ; xe 50 phân khối ; học sinh cấp 3 đi xe
+hs/cong-dan/cd-24/ | tra cứu luật ; nghị định thông tư ; còn hiệu lực
+hs/khoa-hoc/kh-32/ | pin chanh ; làm pin ; điện từ trái cây
+hs/khoa-hoc/kh-54/ | cây cần ánh sáng ; cây cần nắng ; lá xanh
+hs/khoa-hoc/kh-117/ | quang hợp ; lá cây màu xanh ; diệp lục ; cây cần nắng ; lá xanh
+hs/khoa-hoc/kh-112/ | bảng tuần hoàn ; học thuộc nguyên tố ; hóa lớp 7
+hs/khoa-hoc/kh-199/ | bánh mì mốc
+kd/bai/dang-ky-ho-kinh-doanh/ | giấy phép kinh doanh ; ra phường ; mở quán thủ tục ; giấy đăng ký
+kd/bai/tach-tien-hai-ngan/ | lẫn lộn tiền ; tiền hàng tiền nhà ; tài khoản riêng
+kd/bai/truoc-khi-mo-nam-cau-tu-hoi/ | nghỉ việc ra kinh doanh ; có nên mở quán ; sợ thất bại
+kd/bai/ban-thu-truoc-khi-thue-mat-bang/ | thử nghiệm ; vốn ít ; bán ở nhà trước
+kd/bai/chon-mat-bang-hop-dong-thue/ | thuê mặt bằng ; chủ nhà tăng giá ; cọc mặt bằng ; vị trí quán ; coi hợp đồng
+kd/bai/hang-ton-kho/ | hàng ế ; bán không hết ; xả hàng ; hàng hỏng
+kd/bai/vay-von-tin-dung-den/ | vay vốn làm ăn ; ngân hàng chính sách ; vay ngân hàng mở quán
+kd/bai/diem-hoa-von/ | bao lâu thu hồi vốn ; hòa vốn ; bán bao nhiêu thì đủ
+kd/bai/tu-tra-luong-cho-minh/ | rút tiền quán ; lương chủ quán
+kd/bai/pccc-cua-hang-tai-nha/ | bình chữa cháy ; công an phường kiểm tra ; cháy nổ
+kd/bai/bien-hieu-via-he-tieng-on/ | lấn vỉa hè ; bảng hiệu ; bị phạt ; mở nhạc lớn
+kd/bai/tam-ngung-thay-doi-cham-dut/ | tạm nghỉ bán ; nghỉ bán vài tháng ; đổi địa chỉ ; trả giấy phép ; báo thuế
+kd/bai/hoa-don-dien-tu-may-tinh-tien/ | xuất hóa đơn ; máy tính tiền ; phần mềm bán hàng ; khách đòi hóa đơn
+kd/bai/thue-nguoi-lam-hop-dong-luong-toi-thieu/ | thuê nhân viên ; trả lương phục vụ ; nhân viên bán thời gian ; tuyển người
+kd/bai/nganh-quan-an/ | bán cơm ; bán bún phở ; mở quán nhậu ; bán đồ ăn sáng ; xe bánh mì
+kd/bai/nganh-tap-hoa/ | mở tạp hóa ; siêu thị mini ; bán hàng xén
+kd/bai/nganh-ban-hang-online/ | bán hàng tiktok ; bán shopee ; bán trên mạng ; bán livestream
+kd/bai/nganh-sua-xe-may/ | tiệm sửa xe ; rửa xe ; thay nhớt
+kd/bai/nganh-giat-ui/ | tiệm giặt ủi ; giặt sấy ; giặt là
+kd/bai/nganh-nha-tro/ | xây phòng trọ ; homestay ; cho thuê phòng
+kd/bai/nganh-gia-su-lop-hoc-them/ | dạy kèm ; dạy thêm ; trung tâm ; lớp học thêm
+kd/bai/mo-lop-hoc-them-tai-nha-thu-tuc/ | dạy thêm ở nhà ; dạy kèm ; xin phép dạy thêm ; giáo viên dạy thêm
+kd/bai/nganh-giao-hang/ | shipper ; chạy xe ôm công nghệ ; grab ; giao đồ ăn
+kd/bai/ban-qua-ung-dung-giao-do-an/ | shopeefood ; grabfood ; chiết khấu ; đăng ký quán lên app
+kd/bai/chay-ung-dung-hay-tu-nhan-don/ | shipper ; chạy grab ; chạy shopeefood ; tài xế công nghệ
+kd/bai/quang-ba-chi-phi-thap/ | quảng cáo facebook ; marketing ; kéo khách ; google map ; phát tờ rơi
+kd/bai/giu-khach-quen/ | khách không quay lại ; tích điểm ; khách ruột
+kd/bai/dinh-gia-ban/ | tăng giá ; đối thủ bán rẻ ; cạnh tranh giá ; phá giá
+kd/bai/dau-hieu-lo-that/ | buôn bán ế ; vắng khách ; thua lỗ ; bù lỗ
+kd/bai/mo-them-diem-ban/ | mở chi nhánh ; mở quán thứ hai ; nhượng quyền
+kd/bai/bep-tai-nha-ve-sinh-attp/ | làm bánh bán online ; nấu ăn tại nhà bán ; bán đồ ăn tự làm
+kd/bai/hang-can-han-hang-ton-tap-hoa/ | gần hết hạn ; hết hạn sử dụng ; hết date ; cận date
+kd/bai/dong-goi-giao-dac-san-tuoi/ | gửi hải sản ; gửi trái cây ; đồ tươi sống
+kd/bai/hop-dong-thue-tam-tru-nha-tro/ | tiền điện phòng trọ ; người thuê trốn ; đăng ký tạm trú ; tiền cọc phòng
+kn/bai-hoc/k1-xac-nhan-chi-dan/ | làm sai ý sếp ; hiểu nhầm yêu cầu ; không hiểu sếp muốn gì
+kn/bai-hoc/k5-ghi-viec-va-bao-som/ | trễ deadline ; trễ hạn ; quên việc ; việc dồn
+kn/bai-hoc/k2-viet-email-cong-viec/ | mail ; email xin nghỉ ; email cho khách ; viết thư
+kn/bai-hoc/k3-noi-ro-cho-vuong-va-nho-giup/ | ngại hỏi ; sợ hỏi ; không biết làm
+kn/bai-hoc/k7-xin-va-dung-phan-hoi/ | góp ý ; feedback ; sếp nhận xét ; tiến bộ ; bị chê
+kn/bai-hoc/k4-de-xuat-cai-tien/ | đề xuất ý tưởng ; sáng kiến ; kaizen
+kn/bai-hoc/k7-ke-hoach-90-ngay/ | thử việc ; mới vào công ty ; việc mới ; hòa nhập
+kn/bai-hoc/k7-doc-tin-tuyen-dung/ | tìm việc làm thêm ; tin tuyển dụng lừa đảo ; việc part time ; kiếm việc
+kn/bai-hoc/k2-chuan-bi-phong-van/ | phỏng vấn xin việc ; hỏi lương ; run khi phỏng vấn ; mặc gì đi phỏng vấn
+kn/bai-hoc/k7-chuan-bi-danh-gia-90-ngay/ | hết thử việc ; đánh giá nhân viên ; ký hợp đồng chính thức
+kn/bai-hoc/k1-nghe-va-chot-viec-sau-hop/ | họp xong ; biên bản họp ; họp không hiệu quả ; cuộc họp dài ; không ai làm
+kn/bai-hoc/k3-tim-nguyen-nhan-goc/ | lỗi lặp lại ; 5 why ; sửa hoài không hết
+kn/bai-hoc/k6-khi-viec-khong-nhu-ke-hoach/ | làm hỏng việc ; mắc lỗi ở công ty ; báo tin xấu
+kn/bai-hoc/k8-phoi-hop-dong-nghiep/ | đồng nghiệp khó ưa ; phòng ban khác ; đùn đẩy ; không hợp tác
+kn/bai-hoc/k2-thuyet-phuc-khong-can-chuc-danh/ | đàm phán lương ; xin tăng lương ; thuyết phục sếp ; thương lượng
+kn/bai-hoc/k9-kem-cap-dong-nghiep/ | đào tạo người mới ; hướng dẫn nhân viên mới ; mentor
+kn/bai-hoc/k5-du-an-gon-nhe/ | quản lý dự án ; project ; tiến độ dự án
+kn/bai-hoc/k7-lam-moi-nghe-nghiep/ | chuyển nghề ; nhảy việc ; chán nghề ; làm lâu không tiến
+kn/bai-hoc/k9-giao-viec-va-theo-doi/ | nhân viên làm sai ; ôm việc ; nhân viên lười ; ủy quyền
+kn/bai-hoc/k1-lang-nghe-de-coaching/ | nói chuyện riêng với nhân viên ; one on one ; nhân viên muốn nghỉ
+kn/bai-hoc/k8-doi-thoai-kho/ | nhân viên cãi nhau ; phê bình nhân viên ; nói chuyện khó nói
+kn/bai-hoc/k10-dung-ai-an-toan/ | chatgpt ; gemini ; copilot ; ai viết hộ
+kn/bai-hoc/k10-mat-khau-va-thong-tin-ca-nhan/ | nộp căn cước ; giữ giấy tờ ; tài khoản công ty
+kn/bai-hoc/k2-pitch-ba-phut/ | gọi vốn ; nhà đầu tư ; thuyết trình ; khởi nghiệp
+kn/bai-hoc/k6-chu-dong-va-phuc-hoi/ | thất bại ; phá sản ; đứng dậy
+kn/bai-hoc/k9-tuyen-va-giu-nhan-vien-dau-tien/ | tuyển dụng ; nhân viên nghỉ hoài ; giữ người
+tn/bai/hop-dong-lao-dong/ | không ký hợp đồng ; thử việc ; giữ bằng gốc ; giữ căn cước ; đặt cọc ; nghỉ ngang
+tn/bai/tien-luong-lam-them-gio/ | tăng ca ; ot ; lương lễ tết ; trừ lương ; phạt tiền ; lương tối thiểu ; nợ lương
+tn/bai/bao-hiem-xa-hoi/ | trợ cấp thất nghiệp ; vssid ; rút bảo hiểm một lần ; trốn đóng bảo hiểm ; sổ bảo hiểm ; lương hưu
+tn/bai/an-toan-ve-sinh-lao-dong/ | bụi vải ; ho ; xưởng may ; bụi phổi ; khám sức khỏe công ty ; bụi ; mùi độc ; nóng quá ; môi trường làm việc
+tn/bai/di-lam-viec-o-nuoc-ngoai/ | đi nhật ; đi hàn ; đi đài loan ; phí môi giới ; thực tập sinh ; đơn hàng
+tn/bai/giu-bang-chung/ | kiện công ty ; tố cáo ; khiếu nại ; nợ lương ; quỵt lương ; thanh tra lao động
+tn/bai/tai-nan-lao-dong/ | té ngã ở xưởng ; đứt tay ; máy cán ; gãy tay ; đền bù ; viện phí ; bồi thường
+tn/bai/gio-lam-viec-nghi-ngoi/ | 12 tiếng ; làm 12 tiếng ; bắt tăng ca ; ép tăng ca ; phép năm ; nghỉ phép ; nghỉ lễ tết ; chủ nhật ; làm quá giờ ; mấy tiếng một ngày
+tn/bai/tro-cap-thoi-viec-mat-viec/ | sa thải ; đuổi việc ; cắt giảm nhân sự ; thất nghiệp ; nghỉ việc được tiền gì
+tn/bai/bao-hiem-y-te/ | khám trái tuyến ; đi viện ; thẻ bảo hiểm ; viện phí ; khám bệnh
+tn/bai/hoa-chat/ | mùi sơn ; keo dán ; dung môi ; xưởng sơn ; độc hại ; nhuộm ; mùi nồng
+tn/bai/lao-dong-nu/ | nghỉ thai sản ; sinh con ; có bầu ; đuổi việc khi mang thai ; nuôi con nhỏ
+tn/bai/phan-biet-doi-xu-quay-roi/ | sàm sỡ ; đụng chạm ; sếp gạ gẫm ; nhắn tin gợi dục ; kỳ thị
+tn/bai/truoc-khi-di-nuoc-ngoai/ | xuất khẩu lao động ; vay tiền đi nhật ; học tiếng ; giấy tờ đi nước ngoài
+tn/bai/ve-nuoc/ | mới từ nhật về ; hết hạn hợp đồng về nước ; nenkin ; tiền ký quỹ ; tiền cọc xuất khẩu
+tn/bai/vay-qua-ung-dung-tin-dung-den/ | app vay tiền ; khủng bố điện thoại ; đòi nợ ; giang hồ ; siết nợ
+tn/bai/nong-dan-ngu-dan/ | phun thuốc sâu ; đi biển ; làm ruộng ; thuốc bảo vệ thực vật
+tn/bai/lao-dong-tu-do/ | shipper ; grab ; phụ hồ ; giúp việc ; bán vé số ; ve chai
+tn/bai/mua-ban-nguoi/ | campuchia ; bị nhốt ; tịch thu hộ chiếu ; việc nhẹ lương cao ; casino
+tn/bai/bao-luc-gia-dinh/ | chồng đánh ; bạo hành ; đánh đập ; ly hôn chồng vũ phu ; nhà tạm lánh
+tn/bai/suc-khoe-tam-than/ | trầm cảm ; khám tâm thần ở đâu ; bệnh viện tâm thần ; tâm thần phân liệt
+bv/nha-minh/nl-02/ | nước máy ; nước giếng ; máy lọc nước ; nước sạch
+bv/nha-minh/nl-03/ | máy lọc không khí ; mùi khói ; thông gió ; nấm mốc ; ẩm mốc
+bv/nha-minh/nl-05/ | túi ni lông ; ống hút ; hộp xốp ; ly nhựa
+bv/nha-minh/nl-06/ | hộp nhựa ; lò vi sóng ; bình nước ; hộp xốp
+bv/nha-minh/nl-08/ | nghẹt cống ; thông cống ; nghẹt ống ; bồn rửa chén ; dầu ăn thừa
+bv/nha-minh/nl-09/ | karaoke ; loa kẹo kéo ; hàng xóm ồn ; mở nhạc
+bv/nha-minh/nl-10/ | ô nhiễm ; aqi ; khẩu trang n95 ; không khí xấu
+bv/nha-minh/nl-11/ | nước tẩy ; thuốc xịt muỗi ; nước lau nhà ; tẩy bồn cầu
+bv/nha-minh/nl-12/ | phun thuốc sâu ; nhà máy xả thải ; mùi hôi ; gần khu công nghiệp
+bv/nha-minh/nl-13/ | điện nước ; tiền điện ; máy lạnh tốn điện ; tủ lạnh ; bình nóng lạnh
+bv/nha-minh/nl-17/ | trời nóng ; nắng nóng ; ông bà ; say nắng
+bv/nha-minh/nl-19/ | ngập nước ; mưa bão ; điện giật khi ngập
+bv/nha-minh/nl-20/ | trồng cây ; cây bóng mát ; cây trong nhà ; ban công ; trồng rau
+bv/nhan-ai-dong-vat/dv-07/ | chó cắn ; mèo hoang ; chó dại ; chó thả rông
+bv/nhan-ai-dong-vat/dv-02/ | nuôi mèo ; nuôi chó ; nuôi cá ; thú cưng
+th/giao-thoa/tuan-07/ | lòng tốt ; thương người
+th/giao-thoa/tuan-08/ | tha thứ ; hận ; oán giận ; bỏ qua
+th/khoa-hoc/khac-ky-1/ | điều kiểm soát được ; không kiểm soát được ; bình thản
+th/khoa-hoc/khac-ky-3/ | sợ chết ; sợ già ; mất người thân ; tang
+th/khoa-hoc/khac-ky-4/ | giận ở chỗ làm ; người khó chịu ; sếp khó tính
+th/khoa-hoc/hoi-giao-3/ | rumi ; sufi ; thơ rumi
+th/khoa-hoc/phat-giao-3/ | cái tôi ; vô ngã ; chấp ngã ; dính mắc ; buông bỏ
+th/khoa-hoc/phat-giao-4/ | phật tử tại gia ; làm ăn theo lời phật ; hiếu thảo
+th/khoa-hoc/dao-giao-2/ | buông bỏ ; thuận tự nhiên ; ít mà đủ
+th/khoa-hoc/do-thai-giao-1/ | yêu người lân cận ; ngày nghỉ ; mười điều răn
+th/khoa-hoc/kito-giao-4/ | yêu người lân cận ; giúp người nghèo ; bác ái
+th/khoa-hoc/kito-giao-2/ | cầu nguyện ; tập cầu nguyện
+th/khoa-hoc/giao-thoa-1/ | người yêu cũ ; chia tay ; tha thứ ; cái tôi ; bớt ích kỷ ; im lặng ; buông
+ta/viet-nam/cho/01/ | chợ quê ; đi chợ ; tả chợ ; market
+ta/viet-nam/an-uong/01/ | món ăn việt nam ; phở ; giới thiệu món ăn
+ta/viet-nam/di-lai/02/ | xe máy ; giao thông ; kẹt xe
+ta/viet-nam/cho-lam/03/ | công việc ; đi làm ; đồng nghiệp
+ta/ielts/pronunciation/06-final-s-z/ | quên s cuối ; âm cuối s ; thiếu âm đuôi ; nuốt âm cuối
+ta/ielts/pronunciation/12-n-l/ | nói ngọng ; lẫn n l ; phân biệt n và l
+ta/ielts/pronunciation/17-th-sounds/ | âm th ; phát âm th
+dn/khoa-hoc/van-dong-an-toan/tuan-9/phong-te-nga/ | người già té ; ông bà bị té ; té trong nhà tắm ; tập chống té
+hs/toan/toan-05/ | bảng cửu chương ; bảng nhân ; học thuộc bảng nhân ; phép nhân lớp 2 ; lớp 3
+hs/toan/toan-06/ | phép chia ; chia có dư ; bảng chia
+hs/toan/toan-07/ | toán có lời văn ; toán đố ; sơ đồ đoạn thẳng
+hs/toan/toan-13/ | số âm ; số nguyên ; cộng trừ số nguyên ; lớp 6
+hs/toan/toan-51/ | tổng hiệu ; toán lớp 4
+hs/toan/toan-60/ | cộng phân số ; quy đồng ; khác mẫu
+hs/toan/toan-64/ | đặt tính chia ; chia hai chữ số
+hs/toan/toan-77/ | diện tích hình tròn ; chu vi hình tròn ; số pi
+hs/toan/toan-79/ | giảm giá ; tính phần trăm ; khuyến mãi
+hs/toan/toan-86/ | vận tốc ; quãng đường ; toán chuyển động
+hs/toan/toan-107/ | dấu hiệu chia hết
+hs/toan/toan-108/ | số nguyên tố
+hs/toan/toan-109/ | ước chung lớn nhất ; ucln
+hs/toan/toan-110/ | bội chung nhỏ nhất ; bcnn
+hs/toan/toan-162/ | phương trình bậc nhất ; tìm x ; giải phương trình ; lớp 8
+hs/toan/toan-164/ | hàm số bậc nhất ; đồ thị
+hs/toan/toan-169/ | định lý pitago ; pythagore ; pytago
+hs/toan/toan-172/ | hệ phương trình ; lớp 9
+hs/toan/toan-179/ | lượng giác ; sin cos tan ; tỉ số lượng giác
+hs/toan/toan-185/ | phương trình bậc hai ; delta ; ôn thi vào 10
+hs/doc-p4c/doc-01/ | con đọc chậm ; tập đọc ; đọc to ; đánh vần ; con lười đọc sách ; lớp 1
+hs/doc-p4c/doc-08/ | từ khó ; vốn từ ; chính tả
+hs/doc-p4c/doc-28/ | tả mẹ ; tả bố ; tả ông bà ; tả người ; tập làm văn
+hs/doc-p4c/doc-34/ | tả cảnh ; tả con đường ; tả ngôi nhà
+hs/doc-p4c/doc-61/ | viết về mẹ ; biểu cảm về mẹ ; ông bà
+hs/doc-p4c/doc-52/ | nghị luận xã hội ; dàn ý ; viết văn nghị luận
+hs/doc-p4c/doc-37/ | nói trước lớp ; thuyết trình ; rụt rè khi nói
+hs/cach-hoc-cach-nghi/hs-39/ | nuốt đồng xu ; bé nuốt ; sặc sữa ; tím tái ; em bé hóc
+hs/cach-hoc-cach-nghi/hs-38/ | mắc nghẹn ; hóc xương ; vỗ lưng ; hóc thức ăn
+hs/cach-hoc-cach-nghi/hs-40/ | phỏng ; bỏng dầu ; bỏng nước sôi ; bỏng bô xe
+hs/cach-hoc-cach-nghi/hs-42/ | méo miệng ; tê một bên ; nói ngọng ; tê tay chân ; tai biến ; yếu liệt
+hs/cach-hoc-cach-nghi/hs-73/ | đứt tay ; vết thương ; cầm máu ; rách da
+hs/cach-hoc-cach-nghi/hs-75/ | ong đốt ; dị ứng hải sản ; sưng mặt ; khó thở
+hs/cach-hoc-cach-nghi/tv-08/ | sao chết ; sao nổ ; hố đen
+hs/cach-hoc-cach-nghi/tv-07/ | hệ mặt trời ; các hành tinh ; sao hỏa
+hs/cach-hoc-cach-nghi/ks-11/ | tiến hóa ; con người từ khỉ ; darwin
+hs/cach-hoc-cach-nghi/ks-10/ | adn ; di truyền ; gen
+hs/hoi-nguon/su-10/ | dòng thời gian ; cây gia đình ; lịch sử gia đình
+hs/hoi-nguon/su-29/ | hỏi chuyện ông bà ; phỏng vấn ông bà ; chuyện ngày xưa
+dn/khoa-hoc/cham-tam-tri-co-ban/tuan-5/giac-ngu/ | đêm nằm nghĩ ngợi ; tối nằm suy nghĩ ; mất ngủ vì lo
+dn/khoa-hoc/cham-tam-tri-co-ban/tuan-2/goi-ten-tho-cham/ | dằn vặt ; bực bội ; tủi thân ; cảm xúc tiêu cực
+dn/khoa-hoc/15-phut-moi-ngay/tuan-4/goi-ten-cam-xuc/ | bực mình ; nóng nảy ; bị mắng ở chỗ làm
+dn/khoa-hoc/vo-chong-dong-long/tuan-3/noi-khi-bat-dong/ | chồng không nghe ; vợ hay cằn nhằn ; nói chuyện với chồng ; góp ý vợ
+dn/khoa-hoc/vo-chong-dong-long/tuan-6/hop-vo-chong/ | thời gian cho nhau ; vợ chồng ít nói chuyện
+tn/bai/quan-ly-tien-luong/ | lương 5 triệu ; lương 8 triệu ; lương 10 triệu ; chia lương ; gửi tiền về quê
+ta/viet-nam/ | tiếng anh đời thường ; sài gòn ; hà nội ; giao tiếp hằng ngày ; tiếng anh thực tế
+ta/ielts/pronunciation/29-linking/ | nối âm ; tây nói nhanh ; nghe không kịp ; nuốt chữ
+ta/ielts/pronunciation/27-weak-forms/ | nghe không kịp ; đọc lướt ; tây nói nhanh
+ta/ielts/pronunciation/22-schwa-er/ | âm schwa ; âm ơ
+ta/ielts/pronunciation/30-intonation/ | ngữ điệu ; nói đều đều ; lên giọng xuống giọng

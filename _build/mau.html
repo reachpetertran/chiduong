@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="vi" data-site="chiduong" data-muc="giadinh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chỉ đường – tìm đúng bài trong 9 trang tự học miễn phí</title>
+<meta name="description" content="Gõ điều bạn đang cần, nhận đúng bài để đọc từ 9 trang tự học miễn phí của Peter Tran: dạy con, sức khỏe, đi làm, buôn bán, tiếng Anh.">
+<link rel="canonical" href="https://chiduong.daynentang.com/">
+<meta property="og:title" content="Chỉ đường – bạn đang cần tìm gì?">
+<meta property="og:description" content="Một ô hỏi, {{TONG}} bài tự học miễn phí. Câu hỏi không rời khỏi máy của bạn.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://chiduong.daynentang.com/">
+<meta name="theme-color" content="#dcedf5">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/baloo-2-vietnamese-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ds/fonts.css"><link rel="stylesheet" href="/ds/nen.css"><link rel="stylesheet" href="/cong.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<a class="bo-qua" href="#o-hoi">Tới ô hỏi</a>
+<header class="dau-trang"><a class="ten" href="/">Chỉ đường</a><nav aria-label="Trong trang"><a href="#chon">Chọn theo việc</a><a href="#ban-do-khu">Bản đồ</a></nav></header>
+<main>
+<p id="mat-mang" class="the canh" role="status" hidden>Đang mất mạng. Bạn vẫn tìm được bài ở đây, còn mở bài ra đọc thì cần có mạng.</p>
+<section class="chao" aria-labelledby="tua">
+  <div class="nguoi-khung" data-tt="chao">{{NGUOI}}</div>
+  <div class="bang">
+    <h1 id="tua">Bạn đang cần tìm gì?</h1>
+    <form id="hoi" role="search" autocomplete="off">
+      <label for="o-hoi" id="loi-nguoi">Cứ kể như nói với một người quen, tôi chỉ bài cho.</label>
+      <div class="o"><input id="o-hoi" type="search" name="q" enterkeyhint="search" maxlength="200" placeholder="con hay nói dối" autocapitalize="off" spellcheck="false"><button class="nut" type="submit">Tìm</button></div>
+    </form>
+    <p class="goi-y" id="goi-y"><span class="nho">Thử:</span> <button type="button">mất ngủ hoài</button> <button type="button">muốn mở quán nhỏ</button> <button type="button">học lại tiếng Anh từ đầu</button></p>
+  </div>
+</section>
+<section id="ket" aria-live="polite" aria-label="Kết quả" hidden></section>
+<noscript><p class="the canh">Ô hỏi cần JavaScript. Bạn vẫn vào thẳng được chín trang ở danh sách bên dưới. Đang cần giúp gấp: <a href="https://daynentang.com/can-giup-ngay/">số điện thoại khẩn cấp</a>.</p></noscript>
+<section id="chon" aria-labelledby="chon-tua">
+  <h2 id="chon-tua" tabindex="-1">Chưa biết gõ gì? Chọn việc gần nhất</h2>
+  <div id="cay"></div>
+</section>
+<section id="ban-do-khu" aria-labelledby="bd-tua">
+  <h2 id="bd-tua">Bản đồ chín vùng</h2>
+  <p>Bấm một vùng để xem nên đọc gì trước. Hành tinh trên trời là lối đi qua nhiều vùng.</p>
+  <div class="cong-tac" id="kieu" hidden><button type="button" data-kieu="ve" aria-pressed="true">Bản đồ</button><button type="button" data-kieu="ds" aria-pressed="false">Danh sách</button></div>
+  <div class="ban-do-hai">
+    <div id="khung-ve">{{BANDO}}</div>
+    <aside id="tam" aria-live="polite" tabindex="-1" hidden></aside>
+  </div>
+  <ul id="ds-trang">{{DSTRANG}}</ul>
+</section>
+</main>
+<footer>
+  <button type="button" class="nut phu" id="cai" hidden>Cài vào điện thoại</button>
+  <p><strong>Câu hỏi của bạn không rời khỏi máy này.</strong> Trang không dùng AI, không cookie, không theo dõi, không quảng cáo. Việc tìm chạy ngay trên máy bạn.</p>
+  <p>Cổng chỉ dẫn đường tới bài đọc, không thay bác sĩ, luật sư hay cơ quan chức năng. Đang cần giúp gấp: <a href="https://daynentang.com/can-giup-ngay/">Cần giúp ngay</a>.</p>
+  <p class="nho">Mục lục cập nhật ngày {{NGAY}}. Một dự án miễn phí của Peter Tran. <a href="https://github.com/reachpetertran/chiduong">Mã nguồn</a></p>
+</footer>
+</body></html>

@@ -1,0 +1,48 @@
+# Từ bối cảnh của từng trang hoặc nhóm bài (tiền tố đường dẫn dài nhất được dùng). Chỉ để tìm, không hiện ra.
+dn/ | gia đình nuôi dạy con
+dn/khoa-hoc/gia-dinh-0-2/ | em bé 0 2 tuổi nuôi dạy con nhỏ
+dn/khoa-hoc/gia-dinh-2-8/ | con trẻ mầm non tiểu học 2 8 tuổi dạy con
+dn/khoa-hoc/gia-dinh-10-14/ | con tuổi dậy thì thiếu niên cấp 2 dạy con
+dn/khoa-hoc/lon-len-an-toan/ | thiếu niên 10 14 tuổi con tự bảo vệ
+dn/khoa-hoc/hieu-minh/ | thiếu niên tuổi teen 13 17
+dn/khoa-hoc/vo-chong-dong-long/ | vợ chồng hôn nhân
+dn/khoa-hoc/tien-nha-minh/ | tiền chi tiêu gia đình tiết kiệm
+dn/khoa-hoc/viec-nha-chia-deu/ | việc nhà vợ chồng
+dn/khoa-hoc/van-dong-an-toan/ | tập thể dục người cao tuổi
+dn/khoa-hoc/cham-tam-tri-co-ban/ | sức khỏe tâm thần tâm trí cảm xúc
+dn/khoa-hoc/tu-hoc-tu-quan/ | sinh viên học sinh học tập
+dn/khoa-hoc/15-phut-moi-ngay/ | công nhân người lao động
+dn/khoa-hoc/vung-nghe/ | học nghề thợ
+dn/khoa-hoc/tu-tin-an-toan/ | phụ nữ bạn gái
+dn/khoa-hoc/tu-lap-tung-buoc/ | người khuyết tật
+dn/cong-cu/ | bảng mẫu in công cụ
+hs/toan/ | toán học toán con
+hs/khoa-hoc/ | khoa học thí nghiệm con trẻ tại nhà
+hs/doc-p4c/ | đọc viết văn tiếng Việt triết học trẻ em
+hs/hoi-nguon/ | lịch sử sử học
+hs/nha-khoa-hoc/ | khoa học thí nghiệm dự án trẻ em
+hs/cong-dan/ | công dân pháp luật trẻ em
+hs/cach-hoc-cach-nghi/ | người lớn tự học kiến thức
+ta/ | tiếng Anh English
+ta/kids/ | tiếng Anh trẻ em cho bé
+ta/kids/stories/ | truyện tiếng Anh cho bé
+ta/ielts/ | tiếng Anh IELTS người lớn
+ta/ielts/pronunciation/ | tiếng Anh phát âm người lớn
+ta/viet-nam/ | tiếng Anh giao tiếp Việt Nam
+th/ | tâm hồn tĩnh tâm suy ngẫm
+th/goc-tre/ | trò chơi trẻ em bình tĩnh
+th/khe/phat-giao/ | Phật giáo đạo Phật
+th/khe/kito-giao/ | Kitô giáo Kinh Thánh
+th/khe/hoi-giao/ | Hồi giáo
+th/khe/do-thai-giao/ | Do Thái giáo
+th/khe/dao-giao/ | Đạo giáo Lão Tử Trang Tử
+th/khe/bat-nhi/ | Hindu Ấn Độ giáo bất nhị
+th/khe/khac-ky/ | Khắc kỷ triết học
+av/ | ăn uống vận động sức khỏe
+kn/ | kỹ năng đi làm công việc
+kd/ | kinh doanh buôn bán hộ kinh doanh
+kd/bai/nganh- | mở quán tiệm ngành nghề vốn
+tn/ | quyền lợi người lao động công ty luật
+bv/ | thiên nhiên môi trường
+bv/nha-minh/ | nhà môi trường gia đình
+bv/loai-viet-nam/ | động vật thực vật Việt Nam loài

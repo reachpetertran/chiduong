@@ -1,0 +1,47 @@
+# Người chỉ đường. "# mã | tên nút | câu hỏi tiếp"; mỗi dòng dưới: tình huống | bài …  (bài đầu là bài nên đọc trước)
+# con | Dạy con | Chuyện gì của con?
+Con dưới 2 tuổi: chơi, nói chuyện, khi con khóc | dn/khoa-hoc/gia-dinh-0-2/ dn/khoa-hoc/gia-dinh-0-2/tuan-8/khi-con-khoc-khi-bo-me-met/ av/tuoi/an-dam/ av/tuoi/tre-nho/
+Con 2–8 tuổi: tính nết, tự lập, cơn giận | dn/khoa-hoc/gia-dinh-2-8/ dn/khoa-hoc/gia-dinh-2-8/tuan-4/g4-dung-tho-noi/ dn/khoa-hoc/gia-dinh-2-8/tuan-1/t1-minh-tu-lam-duoc/ dn/khoa-hoc/viec-nha-chia-deu/tuan-3/3a-day-con-lam-viec-nha/ th/goc-tre/
+Con 10–14 tuổi: ít nói, điện thoại, bạn bè | dn/khoa-hoc/gia-dinh-10-14/ dn/khoa-hoc/gia-dinh-10-14/tuan-2/lang-nghe-de-con-ke/ dn/khoa-hoc/gia-dinh-10-14/tuan-5/dien-thoai-va-mang-xa-hoi/ dn/khoa-hoc/gia-dinh-10-14/tuan-6/ban-be-ruou-bia-thuoc-la/
+Con dùng điện thoại quá nhiều | dn/khoa-hoc/gia-dinh-va-cong-dong/tuan-3/ke-hoach-man-hinh-gia-dinh/ dn/khoa-hoc/gia-dinh-10-14/tuan-5/dien-thoai-va-mang-xa-hoi/ dn/cong-cu/thoa-thuan-gia-dinh/
+Học Toán, khoa học, đọc viết ở nhà | hs/hoc-cung-con/ hs/toan/ hs/khoa-hoc/ hs/doc-p4c/ hs/hoi-nguon/
+An toàn: bắt nạt, xâm hại, người lạ | hs/cong-dan/cd-08/ dn/khoa-hoc/lon-len-an-toan/ dn/khoa-hoc/lon-len-an-toan/tuan-2/ranh-gioi-co-the/ hs/cong-dan/cd-15/ hs/cong-dan/cd-17/
+Ra ngoài, thương cây cỏ và con vật | bv/hoc-cung-con/ bv/so-thien-nhien/ bv/nhan-ai-dong-vat/ bv/loai-viet-nam/
+# khoe | Khỏe hơn | Bạn muốn khỏe hơn ở chỗ nào?
+Ngủ không ngon | av/ngu-nghi/ve-sinh-giac-ngu/ av/ngu-nghi/mat-ngu-man-tinh/ av/ngu-nghi/gio-ngu/ dn/khoa-hoc/cham-tam-tri-co-ban/tuan-5/giac-ngu/
+Ăn uống, cân nặng | av/bat-dau/ av/an-uong/dia-an/ av/an-uong/duong-tu-do/ av/an-uong/muoi/ av/hieu-dung/ngo-nhan-nhin-an/
+Ít vận động, ngồi nhiều, đau lưng | av/van-dong/ngoi-lau/ av/van-dong/phut-van-dong/ av/phuong-phap/7000-buoc-vilpa/ dn/khoa-hoc/van-dong-an-toan/tuan-2/ngoi-it-lai/
+Căng thẳng, mệt mỏi | av/tam-sinh-ly/cang-thang/ av/tho/tho-cham/ av/thien/thien-10-phut/ dn/khoa-hoc/cham-tam-tri-co-ban/
+Mang thai, cho con bú | av/tuoi/mang-thai-cho-bu/ av/tuoi/nhu-nhi/ tn/bai/lao-dong-nu/
+Chăm ông bà, bố mẹ lớn tuổi | av/tuoi/cao-tuoi/ dn/khoa-hoc/van-dong-an-toan/tuan-9/phong-te-nga/ dn/khoa-hoc/van-dong-an-toan/ hs/cach-hoc-cach-nghi/hs-13/
+Sơ cứu: bỏng, hóc, đột quỵ | hs/cach-hoc-cach-nghi/hs-40/ hs/cach-hoc-cach-nghi/hs-38/ hs/cach-hoc-cach-nghi/hs-39/ hs/cach-hoc-cach-nghi/hs-42/ hs/cach-hoc-cach-nghi/hs-07/
+# long | Lòng nhẹ hơn | Trong lòng bạn đang thế nào?
+Buồn, trống rỗng, không muốn làm gì | dn/khoa-hoc/cham-tam-tri-co-ban/ dn/khoa-hoc/cham-tam-tri-co-ban/tuan-4/viec-nho-co-y-nghia/ dn/khoa-hoc/cham-tam-tri-co-ban/tuan-8/ket-noi/ tn/bai/suc-khoe-tam-than/
+Lo lắng, nghĩ mãi không dứt | dn/khoa-hoc/cham-tam-tri-co-ban/tuan-6/lo-lang-vong-vo/ dn/khoa-hoc/cham-tam-tri-co-ban/tuan-3/neo-lai/ av/tho/tho-cham/
+Giận, khó tha thứ | th/giao-thoa/tuan-08/ dn/khoa-hoc/cham-tam-tri-co-ban/tuan-3/neo-lai/ th/khoa-hoc/khac-ky-4/
+Vợ chồng hay cãi nhau | dn/khoa-hoc/vo-chong-dong-long/ dn/khoa-hoc/vo-chong-dong-long/tuan-4/khi-nong-gian/ dn/khoa-hoc/vo-chong-dong-long/tuan-3/noi-khi-bat-dong/ dn/khoa-hoc/vo-chong-dong-long/tuan-5/truoc-mat-con/
+Mất phương hướng, muốn sống có ý nghĩa | th/khoa-hoc/giao-thoa-0/ th/khoa-hoc/khac-ky-1/ dn/khoa-hoc/gia-tri-nha-minh/ kn/bai-hoc/k7-hieu-minh-chon-huong/
+Muốn tập thiền, tập tĩnh | av/thien/thien-10-phut/ th/khoa-hoc/phat-giao-1/ th/khoa-hoc/dao-giao-1/ th/khoa-hoc/kito-giao-1/
+Tìm hiểu các tôn giáo, triết lý | th/khe/ th/khoa-hoc/giao-thoa-0/ hs/cach-hoc-cach-nghi/tr-01/
+# lam | Đi làm | Việc của bạn đang ở đoạn nào?
+Tìm việc, viết CV, phỏng vấn | kn/bai-hoc/k2-viet-cv-dau-tien/ kn/bai-hoc/k2-chuan-bi-phong-van/ kn/bai-hoc/k7-doc-tin-tuyen-dung/ kn/lo-trinh/n2/
+Mới đi làm, thử việc | kn/lo-trinh/n3/ kn/bai-hoc/k7-ke-hoach-90-ngay/ kn/bai-hoc/k2-giao-tiep-tuan-dau/ tn/bai/hop-dong-lao-dong/
+Nhiều việc quá, trễ hạn | kn/bai-hoc/k5-sap-uu-tien-nhieu-viec/ kn/bai-hoc/k5-ghi-viec-va-bao-som/ kn/bai-hoc/k3-noi-ro-cho-vuong-va-nho-giup/
+Làm quản lý, dẫn nhóm | kn/lo-trinh/n5/ kn/bai-hoc/k7-tu-chuyen-vien-thanh-quan-ly/ kn/bai-hoc/k9-giao-viec-va-theo-doi/ kn/bai-hoc/k8-doi-thoai-kho/
+Lương, tăng ca, nghỉ phép, hợp đồng | tn/bai/tien-luong-lam-them-gio/ tn/bai/hop-dong-lao-dong/ tn/bai/gio-lam-viec-nghi-ngoi/ tn/bai/giu-bang-chung/
+Bị cho nghỉ việc, tai nạn, bị quấy rối | tn/tinh-huong/ tn/bai/tro-cap-thoi-viec-mat-viec/ tn/bai/tai-nan-lao-dong/ tn/bai/phan-biet-doi-xu-quay-roi/ tn/danh-ba/
+Đi làm việc ở nước ngoài | tn/bai/truoc-khi-di-nuoc-ngoai/ tn/bai/di-lam-viec-o-nuoc-ngoai/ tn/bai/ve-nuoc/
+# ban | Buôn bán, tiền bạc | Bạn đang ở đâu với chuyện tiền?
+Mới có ý tưởng mở quán, mở tiệm | kd/lo-trinh/ kd/bai/truoc-khi-mo-nam-cau-tu-hoi/ kd/nganh-nghe/ kd/bai/ban-thu-truoc-khi-thue-mat-bang/
+Làm giấy tờ, đăng ký | kd/bai/dang-ky-ho-kinh-doanh/ kd/bai/nganh-nghe-co-dieu-kien/ kd/bai/ho-kinh-doanh-hay-cong-ty/
+Lo thuế, hóa đơn | kd/bai/thue-ho-kinh-doanh-2026/ kd/bai/hoa-don-dien-tu-may-tinh-tien/ kd/bai/ban-tren-san-tmdt-thue/ kd/bai/ban-qua-mang-xa-hoi-tu-khai-thue/
+Đang bán mà ế, lời ít | kd/bai/dau-hieu-lo-that/ kd/bai/gia-von-gia-ban-tien-loi/ kd/bai/quang-ba-chi-phi-thap/ kd/bai/giu-khach-quen/
+Tiền trong nhà luôn thiếu | dn/khoa-hoc/tien-nha-minh/ dn/khoa-hoc/tien-nha-minh/tuan-1/1a-tien-di-dau/ dn/khoa-hoc/tien-nha-minh/tuan-3/3a-quy-khan-cap/ tn/bai/quan-ly-tien-luong/
+Nợ nần, vay nóng, lừa đảo tiền | tn/bai/vay-qua-ung-dung-tin-dung-den/ dn/khoa-hoc/tien-nha-minh/tuan-4/4a-vay-an-toan/ hs/cach-hoc-cach-nghi/hs-37/ hs/cach-hoc-cach-nghi/hs-29/
+# anh | Học tiếng Anh | Học cho ai, đang ở mức nào?
+Cho con: mới bắt đầu | ta/kids/ ta/kids/starters/ ta/kids/stories/
+Cho con: đã biết chút ít | ta/kids/movers/ ta/kids/flyers/ ta/kids/stories/
+Cho mình: mất gốc, phát âm chưa chuẩn | ta/ielts/pronunciation/ ta/ielts/pronunciation/01-english-vs-vietnamese/ ta/ielts/pronunciation/03-reading-ipa/
+Cho mình: nói chuyện đời thường | ta/viet-nam/ ta/viet-nam/an-uong/01/ ta/viet-nam/cho/01/
+IELTS dưới 6.0 | ta/ielts/4-5/ ta/ielts/5-6/ ta/ielts/pronunciation/
+IELTS từ 6.0 trở lên | ta/ielts/6-65/ ta/ielts/65-75/ ta/ielts/75-8/

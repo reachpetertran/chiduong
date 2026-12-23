@@ -1,0 +1,84 @@
+# Nhóm từ gần nghĩa, cách nhau bằng dấu ";". Từ nào trong câu hỏi thì các từ cùng nhóm cũng được tìm, với trọng số thấp hơn.
+con ; bé ; trẻ ; trẻ em ; con cái
+em bé ; nhũ nhi ; trẻ sơ sinh ; trẻ nhỏ
+ba mẹ ; bố mẹ ; cha mẹ ; phụ huynh
+ông bà ; người già ; người cao tuổi ; cao tuổi ; lớn tuổi
+bà bầu ; mang thai ; mang bầu ; thai sản ; có bầu
+nghỉ sinh ; thai sản ; lao động nữ
+điện thoại ; màn hình ; máy tính bảng
+bỏng ; phỏng
+té ; ngã ; té ngã
+hóc ; nghẹn ; dị vật
+mất ngủ ; khó ngủ ; giấc ngủ
+căng thẳng ; stress ; áp lực
+lo lắng ; lo âu ; bồn chồn
+giận ; nóng giận ; tức giận ; cáu ; nổi nóng
+buồn ; trầm cảm ; chán nản
+bắt nạt ; bạo lực học đường ; trêu chọc
+lừa đảo ; lừa gạt ; giả mạo ; scam
+tiết kiệm ; để dành
+chi tiêu ; thu chi ; tiêu xài
+vay ; nợ ; tín dụng
+lương ; tiền lương ; tiền công
+tăng ca ; làm thêm giờ ; ngoài giờ
+sa thải ; đuổi việc ; thôi việc ; mất việc ; nghỉ việc
+sếp ; quản lý ; cấp trên
+xin việc ; tuyển dụng ; phỏng vấn
+cv ; hồ sơ xin việc ; sơ yếu lý lịch
+đồng nghiệp ; làm việc nhóm
+bảo hiểm xã hội ; bhxh
+xuất khẩu lao động ; đi làm việc ở nước ngoài ; nước ngoài
+buôn bán ; kinh doanh ; bán hàng
+quán ; tiệm ; cửa hàng
+cà phê ; cafe ; caffeine
+nail ; làm móng ; tóc
+online ; qua mạng ; sàn thương mại điện tử ; mạng xã hội
+giấy phép ; giấy tờ ; đăng ký
+lời ; lợi nhuận ; tiền lời
+lỗ ; thua lỗ ; ế
+nhà trọ ; phòng trọ ; cho thuê nhà
+chatgpt ; ai ; trí tuệ nhân tạo
+tin giả ; tin sai ; fake news
+mật khẩu ; password ; tài khoản
+phật giáo ; đạo phật ; kinh phật
+kitô giáo ; công giáo ; thiên chúa giáo ; tin lành ; đạo chúa ; kinh thánh
+hồi giáo ; đạo hồi ; qur'an
+đạo giáo ; lão tử ; đạo đức kinh ; trang tử
+khắc kỷ ; stoic ; stoicism
+thiền ; chánh niệm ; ngồi thiền
+rác ; rác thải ; phân loại rác
+túi nilon ; ni lông ; bao ni lông ; bọc nilon ; đồ nhựa
+máy lạnh ; điều hòa
+xe hơi ; ô tô
+giảm cân ; ăn kiêng ; béo phì
+tập thể dục ; vận động ; thể thao
+ăn mặn ; muối ; ăn nhạt
+rượu ; bia ; nhậu
+phát âm ; đọc ; phiên âm
+từ vựng ; từ mới ; vocabulary
+ngữ pháp ; grammar
+thi ; kiểm tra ; ôn thi ; thi cử
+động vật ; con vật ; loài
+trái đất ; địa cầu
+bom hàng ; boom hàng ; hoàn hàng
+mâu thuẫn ; xung đột ; bất đồng ; cãi nhau ; đối thoại khó
+quấy rối ; đụng chạm ; sàm sỡ ; sờ soạng
+bồi thường ; đền bù ; đền ; tai nạn lao động
+bị thương ; gãy tay ; gãy chân ; đứt tay ; tai nạn
+trưởng nhóm ; tổ trưởng ; quản lý
+hết tiền ; cháy túi ; tiền đi đâu
+xài ; dùng ; sử dụng
+ốm ; bệnh ; bị bệnh
+khám phá ; quan sát ; tìm hiểu
+làm quen ; kết bạn ; bạn bè
+đuối nước ; chết đuối ; sông nước
+cháy nhà ; hỏa hoạn ; phòng cháy ; cháy
+đi học ; trường học ; lớp học
+thầy cô ; giáo viên ; thầy giáo
+hợp đồng ; ký giấy ; giao kèo
+hóa đơn ; xuất hóa đơn ; hoá đơn điện tử
+bệnh nghề nghiệp ; hóa chất ; độc hại
+sinh viên ; học sinh ; đại học
+tự tin ; nhút nhát ; rụt rè
+cây ; trồng cây ; chăm cây
+sao ; ngôi sao ; thiên văn ; vũ trụ

@@ -1,0 +1,22 @@
+{
+"th/khe/phat-giao/":{"m":"Bốn khóa về Phật giáo, đọc kinh văn chậm từng tuần, kèm việc nhỏ mỗi ngày."},
+"th/khe/kito-giao/":{"m":"Bốn khóa về Kitô giáo, đọc kinh văn chậm từng tuần, kèm việc nhỏ mỗi ngày."},
+"th/khe/hoi-giao/":{"m":"Bốn khóa về Hồi giáo, đọc kinh văn chậm từng tuần, kèm việc nhỏ mỗi ngày."},
+"th/khe/do-thai-giao/":{"m":"Bốn khóa về Do Thái giáo, đọc kinh văn chậm từng tuần, kèm việc nhỏ mỗi ngày."},
+"th/khe/dao-giao/":{"m":"Bốn khóa về Đạo giáo, đọc Đạo Đức Kinh và Trang Tử chậm từng tuần."},
+"th/khe/bat-nhi/":{"m":"Bốn khóa đọc Bhagavad Gita và Upanishad chậm từng tuần."},
+"th/khe/khac-ky/":{"m":"Bốn khóa về triết học Khắc kỷ: Epictetus, Seneca, Marcus Aurelius."},
+"th/khe/":{"m":"Bảy truyền thống đặt cạnh nhau: Phật giáo, Kitô giáo, Hồi giáo, Do Thái giáo, Đạo giáo, Bất nhị, Khắc kỷ."},
+"ta/ielts/":{"t":"Luyện IELTS cho người lớn","m":"Từ phát âm cho người mất gốc đến band 8.0, chia theo chặng điểm."},
+"ta/kids/starters/":{"t":"Khóa Starters: tiếng Anh cho trẻ mới bắt đầu","m":"Bài học tiếng Anh cho trẻ từ 6 tuổi, học cùng bố mẹ."},
+"ta/kids/movers/":{"t":"Khóa Movers: tiếng Anh cho trẻ, chặng tiếp theo","m":"Học sau khóa Starters, học cùng bố mẹ."},
+"ta/kids/flyers/":{"t":"Khóa Flyers: tiếng Anh cho trẻ, chặng A2","m":"Học sau khóa Movers, học cùng bố mẹ."},
+"ta/kids/":{"t":"Tiếng Anh cho trẻ em"},
+"ta/kids/stories/":{"t":"Thư viện truyện tiếng Anh cho trẻ","m":"Truyện ngắn tiếng Anh để đọc cùng con."},
+"kn/lo-trinh/":{"m":"Bảy chặng nghề nghiệp, từ học sinh đến quản lý và người khởi nghiệp."},
+"kn/ky-nang/":{"m":"Mười kỹ năng làm việc, mỗi kỹ năng có các bài theo từng bậc."},
+"kn/tu-danh-gia/":{"m":"Tự xem mình đang ở bậc nào của mười kỹ năng làm việc."},
+"kn/tai-nguyen/":{"m":"Mẫu và tài liệu dùng kèm các bài kỹ năng làm việc."},
+"tn/tinh-huong/":{"m":"Chọn chuyện bạn đang gặp ở chỗ làm để tới đúng bài."},
+"bv/loai-viet-nam/":{"t":"Loài đặc trưng Việt Nam"}
+}

@@ -8,3 +8,5 @@
   Cache-Control: public, max-age=31536000, immutable
 https://:project.pages.dev/*
   X-Robots-Tag: noindex
+/sw.js
+  Cache-Control: no-cache

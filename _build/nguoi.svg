@@ -1,0 +1,18 @@
+<svg id="nguoi" viewBox="0 0 200 250" aria-hidden="true">
+<ellipse cx="96" cy="240" rx="62" ry="8" class="bong-dat"/>
+<g class="than-nguoi">
+<path d="M78 196v36h-16M112 196v36h16" fill="none" stroke-width="13" class="muc" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M126 128q26 4 22 44q-2 20-24 18z" fill="#4c9a2a" class="vien"/>
+<path d="M58 204V150a37 34 0 0 1 74 0v54q-37 12-74 0z" fill="#e8506e" class="vien"/>
+<path d="M62 142q33 20 66 0l-4 14q-28 14-58 0z" fill="#fff1c2" class="vien"/>
+<path d="M80 176h30v18H80z" fill="#fde3e9" class="vien"/>
+<g class="tay-trai"><path d="M64 156q-20 10-22 34" fill="none" stroke-width="15" class="muc" stroke-linecap="round"/><path d="M64 156q-20 10-22 34" fill="none" stroke="#e8506e" stroke-width="9" stroke-linecap="round"/><path d="M42 146v92" stroke="#6b4a2b" stroke-width="7" stroke-linecap="round"/><circle cx="42" cy="190" r="9" fill="#f6c79a" class="vien"/></g>
+<g class="tay-phai"><path d="M126 156q24 4 38-18" fill="none" stroke-width="15" class="muc" stroke-linecap="round"/><path d="M126 156q24 4 38-18" fill="none" stroke="#e8506e" stroke-width="9" stroke-linecap="round"/><circle cx="166" cy="134" r="10" fill="#f6c79a" class="vien"/></g>
+<g class="dau-nguoi">
+<path d="M58 86a37 40 0 0 1 74 0v10a37 36 0 0 1-74 0z" fill="#f6c79a" class="vien"/>
+<g class="mat-nguoi"><circle cx="82" cy="96" r="5" class="muc-day"/><circle cx="110" cy="96" r="5" class="muc-day"/></g>
+<circle cx="72" cy="108" r="6" fill="#f2a08c"/><circle cx="120" cy="108" r="6" fill="#f2a08c"/>
+<path class="mieng" d="M86 111q10 10 20 0" fill="none" stroke-width="4" stroke-linecap="round"/>
+<path d="M54 82a41 44 0 0 1 82 0z" fill="#f5b700" class="vien"/><path d="M40 84q55-18 110 0q-6 10-22 6q-33-8-66 0q-16 4-22-6z" fill="#f5b700" class="vien"/>
+<path d="M95 50l5 9l10 1l-7 7l2 10l-10-5l-10 5l2-10l-7-7l10-1z" fill="#fff"/>
+</g></g></svg>
