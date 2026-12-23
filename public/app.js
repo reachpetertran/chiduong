@@ -1,5 +1,6 @@
-import { lapChiMucDan, tim } from './tim.js';
-import { nhanRa, LOAI, NGAY_TRA } from './khan-cap.js';
+// Mọi tệp mang cùng mã bản (?v=…) để trình duyệt không trộn tệp cũ với tệp mới
+const V = new URL(import.meta.url).search;
+const [{ lapChiMucDan, tim }, { nhanRa, LOAI, NGAY_TRA }] = await Promise.all([import('./tim.js' + V), import('./khan-cap.js' + V)]);
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -20,7 +21,7 @@ addEventListener('pointermove', e => {
 
 // ---- mục lục: tải một lần, tìm ngay trên máy
 let cm = null;
-const du = fetch('/data/muc-luc.json').then(r => { if (!r.ok) throw r.status; return r.json(); });
+const du = fetch('/data/muc-luc.json' + V).then(r => { if (!r.ok) throw r.status; return r.json(); });
 const sanSang = du.then(async d => (cm = await lapChiMucDan(d)));
 const link = (d, b) => d.mien[b.s] + b.p;
 const ngay = s => s.split('-').reverse().join('/');

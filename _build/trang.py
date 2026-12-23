@@ -12,13 +12,16 @@ ngay = datetime.datetime.now(zoneinfo.ZoneInfo('Asia/Ho_Chi_Minh')).strftime('%d
 for a, b in {'NGUOI': gon(doc('_build', 'nguoi.svg')), 'BANDO': gon(doc('_build', 'ban-do.svg')), 'DSTRANG': ds, 'TONG': tong, 'NGAY': ngay}.items():
     h = h.replace('{{' + a + '}}', b)
 assert '{{' not in h and 'style=' not in h
-open(os.path.join(G, 'public', 'index.html'), 'w', encoding='utf-8').write(h)
-# service worker: lưu sẵn mọi tệp, tên bộ nhớ đổi theo nội dung nên có bản mới là thay cả bộ
+# Mã bản theo nội dung: gắn ?v= vào js, css, json; service worker lưu sẵn cả bộ dưới cùng mã
 CONG = os.path.join(G, 'public')
 tep = sorted(os.path.relpath(os.path.join(r, f), CONG).replace(os.sep, '/') for r, _, fs in os.walk(CONG) for f in fs
-             if f not in ('_headers', 'sw.js', 'index.html') and not f.endswith('.txt'))
-bam = hashlib.sha256(h.encode())
+             if f not in ('_headers', 'sw.js', 'index.html', '404.html') and not f.endswith('.txt'))
+bam = hashlib.sha256((h + doc('_build', 'sw.mau.js')).encode())
 for t in tep: bam.update(t.encode() + open(os.path.join(CONG, t), 'rb').read())
-sw = doc('_build', 'sw.mau.js').replace('{{MA}}', bam.hexdigest()[:10]).replace('{{TEP}}', json.dumps(['/'] + ['/' + t for t in tep]))
+ma = bam.hexdigest()[:10]
+h = re.sub(r'((?:href|src)="/[^"]+\.(?:js|css))"', rf'\1?v={ma}"', h)
+open(os.path.join(CONG, 'index.html'), 'w', encoding='utf-8').write(h)
+co_ma = lambda t: f'/{t}?v={ma}' if t.endswith(('.js', '.css', '.json')) else '/' + t
+sw = doc('_build', 'sw.mau.js').replace('{{MA}}', ma).replace('{{TEP}}', json.dumps(['/'] + [co_ma(t) for t in tep]))
 open(os.path.join(CONG, 'sw.js'), 'w', encoding='utf-8').write(sw)
 print('index.html', len(h) // 1024, 'KB,', tong, 'bài')

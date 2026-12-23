@@ -1,6 +1,6 @@
 // Dựng từ _build/sw.mau.js, đừng sửa tay public/sw.js.
-const BO = 'chiduong-ca194c37f9';
-const TEP = ["/", "/app.js", "/cong.css", "/data/muc-luc.json", "/ds/fonts.css", "/ds/nen.css", "/fonts/baloo-2-latin-600-normal.woff2", "/fonts/baloo-2-latin-800-normal.woff2", "/fonts/baloo-2-vietnamese-600-normal.woff2", "/fonts/baloo-2-vietnamese-800-normal.woff2", "/fonts/be-vietnam-pro-latin-400-normal.woff2", "/fonts/be-vietnam-pro-latin-600-normal.woff2", "/fonts/be-vietnam-pro-vietnamese-400-normal.woff2", "/fonts/be-vietnam-pro-vietnamese-600-normal.woff2", "/icon-192.png", "/icon-512-day.png", "/icon-512.png", "/icon.svg", "/khan-cap.js", "/manifest.webmanifest", "/tim.js"];
+const BO = 'chiduong-998def9595';
+const TEP = ["/", "/app.js?v=998def9595", "/cong.css?v=998def9595", "/data/muc-luc.json?v=998def9595", "/ds/fonts.css?v=998def9595", "/ds/nen.css?v=998def9595", "/fonts/baloo-2-latin-600-normal.woff2", "/fonts/baloo-2-latin-800-normal.woff2", "/fonts/baloo-2-vietnamese-600-normal.woff2", "/fonts/baloo-2-vietnamese-800-normal.woff2", "/fonts/be-vietnam-pro-latin-400-normal.woff2", "/fonts/be-vietnam-pro-latin-600-normal.woff2", "/fonts/be-vietnam-pro-vietnamese-400-normal.woff2", "/fonts/be-vietnam-pro-vietnamese-600-normal.woff2", "/icon-192.png", "/icon-512-day.png", "/icon-512.png", "/icon.svg", "/khan-cap.js?v=998def9595", "/manifest.webmanifest", "/tim.js?v=998def9595"];
 self.addEventListener('install', e => e.waitUntil(
   caches.open(BO).then(c => c.addAll(TEP.map(t => new Request(t, { cache: 'no-cache' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(

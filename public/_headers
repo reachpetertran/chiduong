@@ -10,3 +10,8 @@ https://:project.pages.dev/*
   X-Robots-Tag: noindex
 /sw.js
   Cache-Control: no-cache
+# no-transform: không cho Cloudflare tự chèn mã thống kê vào trang
+/
+  Cache-Control: no-cache, no-transform
+/404
+  Cache-Control: no-cache, no-transform
