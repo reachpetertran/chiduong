@@ -1,5 +1,5 @@
 // Mọi tệp mang cùng mã bản (?v=…) để trình duyệt không trộn tệp cũ với tệp mới
-const V = new URL(import.meta.url).search;
+const V = new URL(document.querySelector('script[src*="app.js"]').src).search; // không dùng import.meta.url: lấy từ bộ nhớ khi mất mạng thì có lúc mất phần ?v=
 const [{ lapChiMucDan, tim }, { nhanRa, LOAI, NGAY_TRA }] = await Promise.all([import('./tim.js' + V), import('./khan-cap.js' + V)]);
 
 const $ = s => document.querySelector(s);
@@ -29,7 +29,7 @@ const ngay = s => s.split('-').reverse().join('/');
 function theBai(d, b) {
   const v = d.vung[b.s], ghi = [];
   if (b.f) ghi.push(b.f + ' phút');
-  if (b.a) ghi.push('cho tuổi ' + b.a);
+  if (b.a) ghi.push('cho tuổi ' + b.a); else if (b.r) ghi.push('bài cho trẻ');
   if (b.k) ghi.push('kiểm tra ngày ' + ngay(b.k));
   if (b.c) ghi.push('chưa dạy thử');
   return `<li data-s="${b.s}"><a href="${esc(link(d, b))}"><strong>${esc(b.t)}</strong>${b.m && !b.n ? `<span class="mo">${esc(b.m)}</span>` : ''}<span class="roi">Sang trang <b>${esc(v.site)}</b>${ghi.length ? ' · ' + esc(ghi.join(' · ')) : ''}</span></a></li>`;

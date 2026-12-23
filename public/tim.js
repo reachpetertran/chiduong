@@ -111,6 +111,9 @@ export function tim(cm, cau, gioiHan = 5) {
   const tu = h ? q.tron : q.co;
   const noiTA = TIENG_ANH.test(cau.toLowerCase().normalize('NFC'));
 
+  // hỏi IELTS mà không nhắc tới con: đưa bài người lớn trước
+  const choNguoiLon = /ielts|band/i.test(cau) && !q.tron.some(t => ['con', 'be', 'tre', 'chau', 'kids', 'flyers', 'tuoi', 'lop'].includes(t));
+
   // đơn vị tìm: từng tiếng, cụm hai tiếng, và cụm gần nghĩa
   const don = [];
   tu.forEach((t, i) => {
@@ -162,6 +165,7 @@ export function tim(cm, cau, gioiHan = 5) {
   for (const i of da.keys()) {
     const b = cm.du.bai[i], f = Math.min(1, phu[i] / tong);
     let he = 0.25 + 0.75 * f;
+    if (choNguoiLon && b.p.startsWith('kids/')) he *= 0.4;
     if (b.s === 'ta' && !noiTA) he *= 0.3;
     else if (b.i) he *= 0.75;
     if (b.g) he *= 1.1;

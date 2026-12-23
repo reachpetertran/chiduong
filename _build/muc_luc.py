@@ -29,7 +29,7 @@ MUC = {
     'kd': 'lo-trinh nganh-nghe chu-de/*'.split(),
     'tn': 'danh-ba tinh-huong nhom/*'.split(),
     'kn': 'lo-trinh lo-trinh/* ky-nang ky-nang/* tu-danh-gia tai-nguyen'.split(),
-    'ta': 'ielts ielts/* kids kids/starters kids/movers kids/flyers kids/stories viet-nam viet-nam/*'.split(),
+    'ta': 'ielts ielts/* kids kids/starters kids/movers kids/flyers kids/stories kids/ielts kids/sach-nho kids/tap-viet viet-nam viet-nam/*'.split(),
 }
 BO_TRANG = {'mien-tru', 'rieng-tu', 'gioi-thieu', 'nhat-ky-sua-doi', 'nguon-va-cap-nhat', 'khung-chuong-trinh', 'nguon-va-ban-quyen', 'bang-chung', ''}
 GHI_DE = json.load(open(os.path.join(GOC, 'data', 'mo-ta-muc.json'), encoding='utf-8'))

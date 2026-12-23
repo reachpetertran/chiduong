@@ -40,7 +40,7 @@ Tiền trong nhà luôn thiếu | dn/khoa-hoc/tien-nha-minh/ dn/khoa-hoc/tien-nh
 Nợ nần, vay nóng, lừa đảo tiền | tn/bai/vay-qua-ung-dung-tin-dung-den/ dn/khoa-hoc/tien-nha-minh/tuan-4/4a-vay-an-toan/ hs/cach-hoc-cach-nghi/hs-37/ hs/cach-hoc-cach-nghi/hs-29/
 # anh | Học tiếng Anh | Học cho ai, đang ở mức nào?
 Cho con: mới bắt đầu | ta/kids/ ta/kids/starters/ ta/kids/stories/
-Cho con: đã biết chút ít | ta/kids/movers/ ta/kids/flyers/ ta/kids/stories/
+Cho con: đã biết chút ít | ta/kids/movers/ ta/kids/flyers/ ta/kids/ielts/ ta/kids/stories/
 Cho mình: mất gốc, phát âm chưa chuẩn | ta/ielts/pronunciation/ ta/ielts/pronunciation/01-english-vs-vietnamese/ ta/ielts/pronunciation/03-reading-ipa/
 Cho mình: nói chuyện đời thường | ta/viet-nam/ ta/viet-nam/an-uong/01/ ta/viet-nam/cho/01/
 IELTS dưới 6.0 | ta/ielts/4-5/ ta/ielts/5-6/ ta/ielts/pronunciation/
