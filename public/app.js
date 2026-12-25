@@ -29,7 +29,7 @@ const ngay = s => s.split('-').reverse().join('/');
 function theBai(d, b) {
   const v = d.vung[b.s], ghi = [];
   if (b.f) ghi.push(b.f + ' phút');
-  if (b.a) ghi.push('cho tuổi ' + b.a); else if (b.r) ghi.push('bài cho trẻ');
+  if (b.a) ghi.push(/^\d/.test(b.a) ? 'cho tuổi ' + b.a : 'cho người lớn'); else if (b.r) ghi.push('bài cho trẻ');
   if (b.k) ghi.push('kiểm tra ngày ' + ngay(b.k));
   if (b.c) ghi.push('chưa dạy thử');
   return `<li data-s="${b.s}"><a href="${esc(link(d, b))}"><strong>${esc(b.t)}</strong>${b.m && !b.n ? `<span class="mo">${esc(b.m)}</span>` : ''}<span class="roi">Sang trang <b>${esc(v.site)}</b>${ghi.length ? ' · ' + esc(ghi.join(' · ')) : ''}</span></a></li>`;
@@ -76,7 +76,7 @@ async function hoi(cau, cuon) {
     o.innerHTML = '<h2>Cổng không bàn chuyện này</h2><p>Bạn thử hỏi về dạy con, sức khỏe, công việc, buôn bán hoặc tiếng Anh nhé.</p>';
     o.hidden = false; sangVung([]); noi('chua', 'Chuyện này tôi không chỉ đường được.'); return;
   }
-  let { ket, chac } = tim(cm, cau, 5), ds = ket.map(k => k.bai);
+  let { ket, chac, y } = tim(cm, cau, 40), ds = ket.map(k => k.bai);
   // Lúc khẩn cấp không đưa bài tìm theo chữ (dễ ra bài nói về cái chết, về thuốc): chỉ đưa bài chọn tay, hoặc không đưa bài nào
   if (gap) { ds = (DOC_THEM[gap] || []).map(([s, p]) => d.bai.find(b => b.s === s && b.p === p)).filter(Boolean); chac = 'co'; }
   const nhac = KHONG_TRA_LOI.find(([m]) => m.test(thuong));
@@ -85,13 +85,42 @@ async function hoi(cau, cuon) {
   else if (chac === 'co') ra += '<h2>Bài nên đọc</h2>';
   else if (chac === 'gan' && ds.length) ra += '<h2>Có thể là mấy bài này</h2><p>Chưa chắc đúng ý bạn. Thử thêm một hai chữ nữa cũng được.</p>';
   else ra += `<h2>Chưa có bài về việc này</h2>${ds.length ? '<p>Dưới đây là bài gần nhất, chỉ gần đúng thôi.</p>' : '<p>Bạn thử gõ cách khác, hoặc chọn việc ở bên dưới.</p>'}`;
-  const hien = chac === 'khong' ? ds.slice(0, 3) : ds;
-  if (hien.length) ra += dsBai(d, hien) + (hien.some(b => b.n) ? GHI_NHAY : '');
-  o.innerHTML = ra; o.hidden = false; toMau(o);
-  sangVung([...new Set(hien.map(b => b.s))]);
-  noi(gap ? 'gap' : chac === 'co' ? 'thay' : 'chua', gap ? 'Xem số điện thoại ngay bên dưới.' : chac === 'co' ? 'Có rồi. Bạn đọc bài đầu trước nhé.' : chac === 'gan' ? 'Tôi đoán là lối này, bạn xem thử.' : 'Chỗ này tôi chưa có lối đi.');
+  if (gap || chac !== 'co') y = [];
+  o.innerHTML = ra + '<div id="ds-ket"></div>'; o.hidden = false;
+  xemKet = { d, y, nghia: -1, trang: '', so: chac === 'khong' ? 3 : 5, ds: chac === 'khong' ? ds.slice(0, 3) : ds, loc: !gap && chac !== 'khong' };
+  veKet();
+  if (y.length) noi('nghe', 'Chữ này có mấy nghĩa. Ý bạn là việc nào bên dưới?');
+  else noi(gap ? 'gap' : chac === 'co' ? 'thay' : 'chua', gap ? 'Xem số điện thoại ngay bên dưới.' : chac === 'co' ? 'Có rồi. Bạn đọc bài đầu trước nhé.' : chac === 'gan' ? 'Tôi đoán là lối này, bạn xem thử.' : 'Chỗ này tôi chưa có lối đi.');
   if (cuon) o.scrollIntoView({ block: gap ? 'start' : 'nearest' });
 }
+
+// ---- danh sách kết quả: hỏi lại khi chữ có nhiều nghĩa, lọc theo trang, xem thêm
+let xemKet = null;
+function veKet(diem) {
+  const { d, y, nghia, trang, so, ds, loc } = xemKet, o = $('#ds-ket');
+  const goc = nghia < 0 ? ds : y[nghia].bai;
+  const cacTrang = loc ? [...new Set(goc.map(b => b.s))] : [];
+  const het = goc.filter(b => !trang || b.s === trang), hien = het.slice(0, so);
+  const nut = (ten, gt, chon, loai) => `<button type="button" class="loc" data-${loai}="${gt}" aria-pressed="${chon}">${esc(ten)}</button>`;
+  let ra = '';
+  if (y.length) ra += `<div class="hoi-lai" role="group" aria-label="Ý bạn là"><p>Ý bạn là:</p>${y.map((n, i) => nut(n.ten, i, i === nghia, 'nghia')).join('')}</div>`;
+  if (!y.length && goc.length > 5 && cacTrang.length > 1) ra += `<div class="hoi-lai" role="group" aria-label="Chỉ tìm trong"><p>Chỉ tìm trong:</p>${cacTrang.map(m => nut(d.vung[m].ten, m, m === trang, 'trang')).join('')}</div>`;
+  if (hien.length) ra += dsBai(d, hien) + (hien.some(b => b.n) ? GHI_NHAY : '');
+  if (het.length > so) ra += `<div class="lui"><button type="button" data-them>Xem thêm ${Math.min(10, het.length - so)} bài</button></div>`;
+  o.innerHTML = ra; toMau(o);
+  sangVung([...new Set(hien.map(b => b.s))]);
+  if (diem) o.querySelector(diem)?.focus({ preventScroll: true });
+}
+$('#ket').addEventListener('click', e => {
+  const b = e.target.closest('#ds-ket button'); if (!b) return;
+  const k = xemKet, { nghia, trang } = b.dataset;
+  if (nghia !== undefined) {
+    k.nghia = +nghia === k.nghia ? -1 : +nghia; k.trang = ''; k.so = 5; veKet(`[data-nghia="${nghia}"]`);
+    if (k.nghia >= 0) noi('thay', 'Vậy thì đọc mấy bài này nhé.');
+  } else if (trang) { k.trang = trang === k.trang ? '' : trang; k.so = 5; veKet(`[data-trang="${trang}"]`); }
+  else { const tu = k.so; k.so += 10; veKet(`.bai li:nth-child(${tu + 1}) a`); }
+});
+
 const oHoi = $('#o-hoi');
 let cho;
 oHoi.addEventListener('input', () => { clearTimeout(cho); noi('nghe'); cho = setTimeout(() => hoi(oHoi.value), 350); });

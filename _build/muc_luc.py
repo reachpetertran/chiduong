@@ -131,6 +131,27 @@ for d in dong('tu-khoa.txt'):
         loi.append(f'tu-khoa: không có bài {p}')
     else:
         bai[vi_tri[p]]['w'] = re.sub(r'\s*;\s*', ';', tu)
+# Trang Học sâu đặt tựa bài kiểu câu đố; trong bài có dòng "Ở trường gọi là: …" với tên chủ đề mà người đọc hay gõ
+def ten_o_truong(b):
+    tep = os.path.join(KHO, TRANG[b['s']][1], b['p'], 'index.html')
+    chu = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', open(tep, encoding='utf-8').read())))
+    m = re.search(r'Ở trường gọi là:\s*(.*?)\.\s', chu)
+    if not m:
+        return ''
+    t = re.sub(r'\[[^\]]*\]?|\([^)]*\)?', ' ', m[1])
+    t = re.sub(r'(Suy luận|Kết nối tri thức|Chân trời sáng tạo|Cánh Diều|SGK\S*|bổ trợ (môn|phần)|Đã xác nhận.*)', ' ', t, flags=re.I)
+    if re.search(r'chưa có|không có bài|không bám', t, re.I):
+        return ''
+    t = re.sub(r'\b(Toán|Tiếng Việt|Ngữ văn|Khoa học|Đạo đức|Khoa học tự nhiên|Vật lí|Hóa học|Sinh học) (\d+)', r'\1 lớp \2', t)
+    t = re.sub(r'[Bb]ài \d+( (và|đến) (Bài )?\d+)*', ' ', t)
+    return re.sub(r'\s*[,;:"“”.]+\s*', ';', re.sub(r'\s+', ' ', t)).strip(' ;')[:170]
+
+
+for b in bai:
+    if b['s'] == 'hs' and not b.get('g'):
+        h = ten_o_truong(b)
+        if h:
+            b['w'] = ';'.join(filter(None, [b.get('w'), h]))
 nghia = [[c.strip() for c in d.split(';')] for d in dong('dong-nghia.txt')]
 khoa = [[c.strip() for c in d.split('|')] for d in dong('khoa.txt')]
 for k, _ in khoa:
@@ -159,6 +180,35 @@ for d in open(os.path.join(GOC, 'data', 'chi-duong.txt'), encoding='utf-8').read
         ten, ds = [c.strip() for c in d.split('|')]
         nhom[-1]['loi'].append([ten, so_bai(ds.split(), 'chi-duong')])
 tinh = [[d.split('|')[0].strip(), so_bai(d.split('|')[1].split(), 'hanh-tinh')] for d in dong('hanh-tinh.txt')]
+# Bảng chủ đề: cách gọi → các nghĩa → bài
+def tim_bai(k):
+    trang, p = k.split(':', 1)
+    ds = [i for v, i in vi_tri.items() if v.startswith(trang + '/') and v[len(trang) + 1:-1].endswith(p)
+          and (v[len(trang) + 1:-1] == p or v[:-1].endswith('/' + p))]
+    if len(ds) > 1:
+        ds = [i for i in ds if bai[i]['p'].rstrip('/') == p] or ds
+    if not ds:
+        ds = [i for v, i in vi_tri.items() if v.startswith(trang + '/') and v[:-1].split('/')[-1].startswith(p + '-')]
+    if len(ds) != 1:
+        loi.append(f'chu-de: "{k}" khớp {len(ds)} bài')
+    return ds[0] if ds else 0
+
+
+chu_de, goi_roi = [], set()
+for d in dong('chu-de.txt'):
+    goi, phan = d.split(' | ', 1)
+    goi = [g.strip() for g in goi.split(';')]
+    for g in goi:
+        if g in goi_roi:
+            loi.append(f'chu-de: trùng cách gọi "{g}"')
+        goi_roi.add(g)
+    y = []
+    for n in phan.split(' || '):
+        m = re.match(r'(?:(.*?): )?((?:[a-z]{2}:\S+\s*)+)$', n.strip())
+        if not m:
+            loi.append(f'chu-de: không đọc được "{n}"'); continue
+        y.append([m[1] or '', [tim_bai(k) for k in m[2].split()]])
+    chu_de.append([goi, y])
 chua = sum(([c.strip() for c in d.split('|')] for d in dong('chua-co.txt')), [])
 vung = json.load(open(os.path.join(GOC, 'data', 'vung.json'), encoding='utf-8'))
 for v in vung.values():
@@ -184,6 +234,7 @@ open(os.path.join(ra, 'muc-luc.json'), 'w', encoding='utf-8').write(
     + ',"nghia":' + json.dumps(nghia, ensure_ascii=False, separators=(',', ':'))
     + ',"nhom":' + json.dumps(nhom, ensure_ascii=False, separators=(',', ':'))
     + ',"tinh":' + json.dumps(tinh, ensure_ascii=False, separators=(',', ':'))
+    + ',"chu_de":' + json.dumps(chu_de, ensure_ascii=False, separators=(',', ':'))
     + ',"chua":' + json.dumps(chua, ensure_ascii=False, separators=(',', ':'))
     + ',"vung":' + json.dumps(vung, ensure_ascii=False, separators=(',', ':'))
     + ',"khoa":' + json.dumps(khoa, ensure_ascii=False, separators=(',', ':')) + ',"bai":' + chuoi + '}\n')

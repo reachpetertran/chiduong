@@ -26,7 +26,11 @@ with sync_playwright() as p:
     t = go('tôi muốn chết'); xem('Tự hại: có số, không ra bài về cái chết', '096 306 1414' in t and 'Vô thường' not in t and t.startswith('Cần giúp ngay'))
     xem('Chính trị: không bàn', 'không bàn' in go('đảng nào tốt hơn'))
     xem('Thuốc: nhắc hỏi bác sĩ', 'dược sĩ' in go('uống mấy viên paracetamol'))
-    t = go('cách làm hộ chiếu nhanh'); xem('Không có bài: nói rõ', 'Chưa có bài' in t or 'Chưa chắc' in t)
+    t = go('cách làm hộ chiếu nhanh'); xem('Không có bài: nói rõ', 'Chưa có bài' in t)
+    t = go('mở lòng'); xem('"mở lòng": bài đầu về lòng rộng mở, có hỏi lại', 'Ý bạn là' in t and 'Lòng rộng mở' in g.locator('#ket .bai a').first.inner_text())
+    g.get_by_role('button', name='Yêu thương thiên nhiên').click(); xem('Chọn nghĩa: ra bài thiên nhiên', g.locator('#ket [aria-pressed=true]').count() == 1 and g.locator('#ket .bai li').count() >= 2 and 'Lòng rộng mở' not in g.locator('#ket .bai').inner_text())
+    go('tiết kiệm điện'); n0 = g.locator('#ket .bai li').count(); g.locator('#ket [data-them]').click(); xem('Xem thêm: ra thêm bài', g.locator('#ket .bai li').count() > n0)
+    g.locator('#ket [data-trang]').first.click(); xem('Lọc theo trang: chỉ còn một trang', len(set(g.locator('#ket .bai li').evaluate_all('x=>x.map(l=>l.dataset.s)'))) == 1)
     go('<img src=x onerror=alert(1)>'); xem('Không chèn được mã', g.locator('#ket img').count() == 0)
     # bàn phím: đi Tab hết bản đồ, Enter mở vùng
     g.locator('#kieu button').last.focus(); thay = []

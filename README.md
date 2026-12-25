@@ -12,6 +12,6 @@ Trang tĩnh, không AI, không cookie, không theo dõi. Câu hỏi được tì
 5. Đẩy lên `main`, Cloudflare Pages tự đăng.
 
 ## Sửa bằng tay ở `data/`
-`hoi-dap.txt` câu thường gặp, `dong-nghia.txt` từ gần nghĩa, `tu-khoa.txt` từ khóa từng bài, `chi-duong.txt` nút chọn, `hanh-tinh.txt` lối đi nhiều trang, `vung.json` bản đồ, `chua-co.txt` chủ đề chưa có bài.
+`hoi-dap.txt` câu thường gặp, `dong-nghia.txt` từ gần nghĩa, `tu-khoa.txt` từ khóa từng bài, `chi-duong.txt` nút chọn, `hanh-tinh.txt` lối đi nhiều trang, `vung.json` bản đồ, `chu-de.txt` tên chủ đề hay gõ, mỗi chủ đề có thể nhiều nghĩa (nút "Ý bạn là"), `chua-co.txt` chủ đề chưa có bài.
 
 Số điện thoại khẩn cấp ở `public/khan-cap.js`: tra lại mỗi quý, đổi cả `NGAY_TRA`.

@@ -71,6 +71,11 @@ section{margin-bottom:var(--s-7)}
 .gap li a{font:800 1.4rem/1 var(--f-title);background:#b3261e;color:#fff;text-decoration:none;border-radius:var(--bo-nho);padding:.75rem 1rem;min-width:5.2rem;text-align:center;white-space:nowrap}
 @media (prefers-color-scheme:dark){.gap{border-color:#ff8a80}.gap h2{color:#ffb4ab}}
 
+.hoi-lai{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:.9rem}
+.hoi-lai p{margin:0;font-weight:700}
+.loc{min-height:44px;font:inherit;font-weight:600;line-height:1.2;color:var(--c-ink);background:var(--c-surface);border:2px solid var(--c-line);border-radius:999px;padding:.45rem 1rem;cursor:pointer;text-align:left}
+.loc[aria-pressed=true]{background:var(--c-ink);color:var(--c-surface)}
+
 /* Nút chọn */
 #cay{outline:0}
 .o-chon{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.9rem}

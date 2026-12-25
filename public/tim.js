@@ -42,6 +42,26 @@ export function tachCau(cau) {
   return { co: co.map(k => k[0]), tron: co.map(k => k[1]), khongDau: tu.length > 0 && co.every(k => k[0] === k[1]) };
 }
 
+// Lứa tuổi của bài: theo ghi chú của bài, hoặc theo khóa
+const TUOI_KHOA = [['khoa-hoc/gia-dinh-0-2', 0, 2], ['khoa-hoc/gia-dinh-2-8', 2, 8], ['khoa-hoc/gia-dinh-10-14', 10, 14], ['khoa-hoc/lon-len-an-toan', 10, 14], ['khoa-hoc/hieu-minh', 13, 17], ['goc-tre', 6, 12],
+  ['tuoi/nhu-nhi', 0, 0], ['tuoi/an-dam', 0, 1], ['tuoi/tre-nho', 1, 2], ['tuoi/mam-non', 3, 5], ['tuoi/tieu-hoc', 6, 11], ['tuoi/vi-thanh-nien', 12, 17]];
+function khoangTuoi(b) {
+  const k = TUOI_KHOA.find(([p]) => b.p.startsWith(p));
+  if (k) return [k[1], k[2]];
+  const m = b.s === 'hs' || b.s === 'bv' ? /^(\d+)-(\d+)$/.exec(b.a || '') : null;
+  return m ? [+m[1], +m[2]] : null;
+}
+/** "lớp 5", "5 tuổi", "8 tháng" trong câu hỏi → [tuổi, câu đã bỏ phần đó] */
+export function docTuoi(cau) {
+  let tuoi = null;
+  const con = cau.normalize('NFC').replace(/(lớp|lop)\s*(\d{1,2})(?!\d)|(\d{1,3})\s*(tuổi|tuoi|tháng|thang)(?![\p{L}])/giu, (ca, lop, n, so, dv) => {
+    if (lop ? +n < 1 || +n > 12 : /th/i.test(dv) ? +so > 24 || !/bé|con|trẻ|\bbe\b|\btre\b/i.test(cau) : +so > 18) return ca;
+    tuoi = lop ? +n + 5 : /th/i.test(dv) ? Math.floor(+so / 12) : +so;
+    return ' ';
+  });
+  return tuoi === null ? [null, cau] : [tuoi, con.trim() || cau];
+}
+
 /** Lập chỉ mục từng đợt: yield giữa các đợt để máy yếu không bị đứng hình. */
 function* dungChiMuc(du) {
   const khoaBai = du.khoa.slice().sort((a, b) => b[0].length - a[0].length);
@@ -65,10 +85,18 @@ function* dungChiMuc(du) {
     for (const t of new Set((x.t[h] + x.m[h]).trim().split(/ +/))) dem[h].set(t, (dem[h].get(t) || 0) + 1);
     for (const t of new Set((x.t[h] + x.m[h] + x.w[h] + x.c[h]).trim().split(/[ ·]+/))) { const l = co[h].get(t); if (l) l.push(x.i); else co[h].set(t, [x.i]); }
   }
+  const cap = [new Map(), new Map()]; // cặp hai tiếng → số bài có cặp đó
+  for (const x of muc) for (const h of [0, 1]) {
+    if (!h && x.i % 150 === 149) yield;
+    const ds = new Set();
+    for (const doan of [x.t[h], x.m[h], ...x.w[h].split('·')]) { const t = doan.trim().split(/ +/); for (let i = 1; i < t.length; i++) ds.add(t[i - 1] + ' ' + t[i]); }
+    for (const c of ds) cap[h].set(c, (cap[h].get(c) || 0) + 1);
+  }
   const N = muc.length;
   const hiem = (t, h) => Math.log(1 + N / ((dem[h].get(t) || 0) + 0.7));
   const nghia = du.nghia.map(nhom => nhom.map(tachCau));
-  return { du, muc, hoi, hiem, nghia, co, N, chuaCo: (du.chua || []).map(tachCau) };
+  return { du, muc, hoi, hiem, nghia, co, cap, N, chuaCo: (du.chua || []).map(tachCau),
+    chuDe: (du.chu_de || []).map(([goi, y]) => ({ goi: goi.map(tachCau), y, ten: y.map(([t]) => tachCau(t)) })), tuoi: du.bai.map(khoangTuoi) };
 }
 
 export function lapChiMuc(du) {
@@ -103,10 +131,41 @@ function giong(cm, q, m) {
 
 function chua(chuoi, cum) { return chuoi.includes(' ' + cum + ' '); }
 
+// Chữ đệm khi hỏi: bỏ đi để thấy chủ đề chính của câu
+const DEM = new Set([...DUNG_CO, ...'bài về tìm đọc học hỏi hiểu thêm bị bớt hơn giúp chỉ xin cho hãy lúc'.split(' ').map(t => khoa(t)[0])]);
+const DEM_TRON = new Set([...DEM].map(t => t.replace(/\d$/, '')).map(t => khoa(t)[1]));
+
+/** Các chủ đề khớp câu hỏi, sát nhất trước: [{y, phu}] với phu là phần câu hỏi mà chủ đề nói tới (0–1). */
+function timChuDe(cm, tu, h) {
+  const nang = t => cm.hiem(t, h) * ((h ? DEM_TRON : DEM).has(t) ? 0.12 : 1);
+  const tong = tu.reduce((s, t) => s + nang(t), 0) || 1, ra = [];
+  for (const c of cm.chuDe) {
+    let tot = 0, dai = 0, goi = null;
+    for (const g of c.goi) {
+      const a = h ? g.tron : g.co;
+      let i = tu.indexOf(a[0]);
+      for (; i >= 0; i = tu.indexOf(a[0], i + 1)) {
+        // đủ các tiếng, đúng thứ tự, cho phép xen một tiếng nếu cách gọi từ ba tiếng trở lên
+        let j = i, k = 1, xen = 0;
+        while (k < a.length && j + 1 < tu.length) { if (tu[j + 1] === a[k]) { j++; k++; } else if (a.length > 2 && !xen && tu[j + 2] === a[k]) { xen = 1; j++; } else break; }
+        if (k < a.length) continue;
+        const phu = a.reduce((s, t) => s + nang(t), 0) / tong * (xen ? 0.9 : 1);
+        if (phu > tot) { tot = phu; dai = a.length; goi = a; }
+      }
+    }
+    if (tot) ra.push({ y: c.y, ten: c.ten, goi, phu: Math.min(1, tot), dai });
+  }
+  return ra.sort((a, b) => b.phu - a.phu || b.dai - a.dai);
+}
+
 /** Trả về {ket: [{bai, diem, phu}], chac: 'co'|'gan'|'khong'} */
 export function tim(cm, cau, gioiHan = 5) {
-  const q = tachCau(cau);
-  if (!q.co.length) return { ket: [], chac: 'khong' };
+  const [tuoi, cauGon] = docTuoi(cau);
+  const q = tachCau(cauGon);
+  if (!q.co.length) return { ket: [], chac: 'khong', y: [] };
+  // gõ sai dấu ("trầm cãm"): có tiếng không gặp ở bài nào mà bỏ dấu thì gặp, nên tìm theo chữ không dấu
+  const saiDau = !q.khongDau && q.co.some((t, i) => !cm.co[0].has(t) && cm.co[1].has(q.tron[i]) && q.tron[i].length > 1);
+  if (saiDau) q.khongDau = true;
   const h = q.khongDau ? 1 : 0;
   const tu = h ? q.tron : q.co;
   const noiTA = TIENG_ANH.test(cau.toLowerCase().normalize('NFC'));
@@ -116,8 +175,16 @@ export function tim(cm, cau, gioiHan = 5) {
 
   // đơn vị tìm: từng tiếng, cụm hai tiếng, và cụm gần nghĩa
   const don = [];
+  // từ ghép ("đầu tư", "tiểu đường"): hai tiếng hay đi cùng nhau thì phải gặp cả cặp mới tính đủ
+  const ghep = tu.map(() => null);
+  for (let i = 1; i < tu.length; i++) {
+    const a = tu[i - 1], b = tu[i];
+    if (laDung(a, h) && laDung(b, h)) continue;
+    const n = (cm.cap[h].get(a + ' ' + b) || 0), na = (cm.co[h].get(a) || []).length, nb = (cm.co[h].get(b) || []).length;
+    if (n >= 2 && n * cm.N > 6 * na * nb) { ghep[i - 1] = ghep[i - 1] || a + ' ' + b; ghep[i] = a + ' ' + b; }
+  }
   tu.forEach((t, i) => {
-    if (!laDung(t, h)) don.push({ cum: t, w: cm.hiem(t, h), goc: 1, tron: !h && q.co[i] === q.tron[i] });
+    if (!laDung(t, h)) don.push({ cum: t, w: cm.hiem(t, h), goc: 1, ghep: ghep[i], tron: !h && q.co[i] === q.tron[i] });
     if (i) {
       const p = tu[i - 1], d1 = laDung(p, h), d2 = laDung(t, h);
       if (!(d1 && d2)) don.push({ cum: p + ' ' + t, w: (cm.hiem(p, h) + cm.hiem(t, h)) * (d1 || d2 ? 0.3 : 0.9), doi: 1 });
@@ -151,6 +218,7 @@ export function tim(cm, cau, gioiHan = 5) {
         if (chua(x.m[h], c)) u += 1;
         if (chua(x.w[h], c)) u += c.includes(' ') ? 2.4 : 1.6;
         if (chua(x.c[h], c)) u += 0.8;
+        if (d.ghep && u && !chua(x.t[h], d.ghep) && !chua(x.m[h], d.ghep) && !chua(x.w[h], d.ghep) && !chua(x.c[h], d.ghep)) u *= 0.2;
         if (u > (v.get(i) || 0)) v.set(i, u);
       }
     }
@@ -169,6 +237,7 @@ export function tim(cm, cau, gioiHan = 5) {
     if (b.s === 'ta' && !noiTA) he *= 0.3;
     else if (b.i) he *= 0.75;
     if (b.g) he *= 1.1;
+    if (tuoi !== null && cm.tuoi[i]) he *= tuoi >= cm.tuoi[i][0] && tuoi <= cm.tuoi[i][1] ? 1.5 : 0.35;
     diem[i] *= he / tong;
     phu[i] = f;
   }
@@ -184,11 +253,45 @@ export function tim(cm, cau, gioiHan = 5) {
   }
   for (const [i, g] of ghim) { diem[i] += 7 * g * g + 1.5 * g; phu[i] = 1 - (1 - phu[i]) * (1 - Math.min(1, g * 1.1)); }
 
-  const xep = [...diem.keys()].filter(i => diem[i] > 0).sort((a, b) => diem[b] - diem[a]);
+  // chủ đề: câu hỏi càng gọn đúng tên chủ đề thì bài chọn tay càng lên trước
+  const hopTuoi = i => (tuoi === null || !cm.tuoi[i] ? 0 : tuoi >= cm.tuoi[i][0] && tuoi <= cm.tuoi[i][1] ? 1 : -1);
+  let cd = timChuDe(cm, tu, h);
+  if (tuoi !== null) { // "vào lớp 1" cũng là tên chủ đề
+    const du = tachCau(cau), ca = timChuDe(cm, h ? du.tron : du.co, h);
+    if ((ca[0]?.phu || 0) > (cd[0]?.phu || 0)) cd = ca;
+  }
+  cd = cd.filter(c => c.phu >= 0.34);
+  let y = [];
+  cd.slice(0, 3).forEach((c, thu) => {
+    // nghĩa nào hợp tuổi, hoặc có tên nhắc tới các chữ còn lại của câu hỏi, thì lên trước
+    const conLai = tu.filter(t => !c.goi.includes(t) && !laDung(t, h));
+    const hop = c.y.map(([, so], n) => {
+      const ten = h ? c.ten[n].tron : c.ten[n].co;
+      return (tuoi === null ? 0 : 5 * Math.max(...so.map(hopTuoi)) + (/ (con|tre|be) /.test(` ${c.ten[n].tron.join(' ')} `) ? 3 : 0)) + conLai.reduce((s, t) => s + (ten.includes(t) ? cm.hiem(t, h) : 0), 0);
+    });
+    const cacY = c.y.map((n, i) => i).sort((a, b) => hop[b] - hop[a] || a - b).map(i => c.y[i]);
+    if (!thu && cacY.length > 1 && c.phu >= 0.6) y = cacY.map(([ten, so]) => ({ ten, bai: so.map(i => cm.du.bai[i]) }));
+    // nghĩa đầu đưa ba bài, mỗi nghĩa sau đưa một bài; câu càng dài thì càng nhường cho phần tìm theo chữ
+    cacY.forEach(([, so], n) => so.forEach((i, k) => {
+      if (n && k) return;
+      const g = (c.phu > 0.95 ? 13 : 9) * c.phu * c.phu * (thu ? 0.6 : 1) * (1 - 0.06 * (n ? 3 + n : k)) * (hopTuoi(i) < 0 ? 0.3 : 1);
+      if (g > 0.5) { diem[i] += g; phu[i] = Math.max(phu[i], c.phu); }
+    }));
+  });
+
+  const cao = Math.max(...diem);
+  // bỏ bài chỉ dính vài chữ khi đã có bài khớp hơn hẳn
+  const phuDau = phu[diem.indexOf(cao)] || 0;
+  const xep = [...diem.keys()].filter(i => diem[i] > 0 && (diem[i] === cao || diem[i] >= (phu[i] >= 0.55 * phuDau ? 0.12 : 0.35) * cao)).sort((a, b) => diem[b] - diem[a]);
   const ket = xep.slice(0, gioiHan).map(i => ({ bai: cm.du.bai[i], diem: diem[i], phu: phu[i] }));
   const dau = ket[0];
+  // chắc chắn khi có chủ đề hoặc câu thường gặp khớp, hoặc bài đầu có ít nhất một cụm liền nhau của câu hỏi
+  const cumLien = don.filter(d => d.doi && d.cum.split(' ').every(t => !laDung(t, h))).map(d => d.cum);
+  const x0 = dau && cm.muc[xep[0]];
+  const lien = !cumLien.length || cumLien.some(c => ['t', 'm', 'w', 'c'].some(o => chua(x0?.[o][h] || '', c)));
+  const vung = lien || giongNhat >= 0.45 || (cd[0]?.phu || 0) >= 0.5;
   // chủ đề biết rõ là chưa có bài (data/chua-co.txt): không nhận vơ bài trùng chữ
   const thieu = cm.chuaCo.some(x => chua(cauNoi, (h ? x.tron : x.co).join(' ')));
-  const chac = !dau || thieu ? 'khong' : dau.phu >= 0.62 ? 'co' : dau.phu >= 0.34 ? 'gan' : 'khong';
-  return { ket, chac, giongNhat };
+  const chac = !dau || thieu ? 'khong' : dau.phu >= 0.62 && vung ? 'co' : dau.phu >= 0.34 ? 'gan' : 'khong';
+  return { ket, chac, giongNhat, y, tuoi };
 }
